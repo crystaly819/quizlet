@@ -1,0 +1,124 @@
+.library-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr);
+}
+
+.library-timer-panel {
+  padding: 0;
+  min-width: 0;
+}
+
+.library-timer-panel::after { display: none; }
+
+.library-illustration { position: absolute; inset: 0; }
+
+.library-scene {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  isolation: isolate;
+  background: #d6c49d;
+}
+
+.library-background,
+.library-table-front {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.library-table-front {
+  z-index: 2;
+  clip-path: inset(76% 0 0 0);
+}
+
+.library-animal {
+  position: absolute;
+  z-index: 1;
+  width: 24%;
+  aspect-ratio: 1;
+  bottom: 23%;
+  background-image: url("./library-animals.png");
+  background-size: 200% 200%;
+  background-repeat: no-repeat;
+  transform-origin: 50% 88%;
+  animation: library-breathe 5s ease-in-out infinite;
+  animation-play-state: paused;
+  will-change: transform;
+}
+
+.library-cat { left: 8%; background-position: 0 0; animation-duration: 5.6s; }
+.library-rabbit { left: 29%; background-position: 100% 0; animation-name: library-write; animation-duration: 3.4s; animation-delay: -1.2s; }
+.library-capybara { left: 51%; background-position: 0 100%; animation-name: library-nod; animation-duration: 7s; animation-delay: -3.1s; }
+.library-bear { left: 73%; background-position: 100% 100%; animation-name: library-review; animation-duration: 4.8s; animation-delay: -2s; }
+
+.library-scene[data-motion="on"] .library-animal { animation-play-state: running; }
+
+.library-scene-hud {
+  position: absolute;
+  z-index: 3;
+  top: 16px;
+  left: 16px;
+  padding: 13px 18px;
+  border: 1px solid rgba(255, 253, 248, 0.7);
+  border-radius: 20px;
+  background: rgba(255, 253, 248, 0.9);
+  box-shadow: 0 8px 24px rgba(58, 45, 21, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.library-room-name {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.library-scene-hud .timer-phase { padding: 0; background: none; font-size: 0.8rem; }
+.library-scene-hud .timer-display { margin-top: 6px; font-size: clamp(2.4rem, 5vw, 4rem); font-variant-numeric: tabular-nums; }
+.library-console { padding: 20px 24px 24px; gap: 16px; }
+.library-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.library-toolbar p { margin: 0; font-weight: 700; color: var(--accent); }
+.library-console .timer-subtitle { margin: 0; }
+.library-console .timer-progress { height: 9px; }
+.library-console .stat-pill { min-width: 100px; flex: 1; padding: 12px; }
+.library-console .stat-pill strong { font-size: 1.05rem; }
+.library-console .timer-controls { position: relative; z-index: 1; }
+.library-console button:disabled { opacity: 0.65; cursor: default; }
+
+@keyframes library-breathe {
+  0%, 100% { transform: translateY(0) rotate(-0.45deg); }
+  50% { transform: translateY(-2px) rotate(0.5deg); }
+}
+@keyframes library-write {
+  0%, 100% { transform: rotate(-0.6deg); }
+  35%, 65% { transform: translateY(1px) rotate(0.65deg); }
+  50% { transform: translateY(-1px) rotate(0.15deg); }
+}
+@keyframes library-nod {
+  0%, 65%, 100% { transform: rotate(-0.6deg); }
+  82% { transform: translateY(3px) rotate(1.2deg); }
+}
+@keyframes library-review {
+  0%, 100% { transform: rotate(0.7deg); }
+  50% { transform: translateY(-2px) rotate(-0.7deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .library-animal { animation: none; will-change: auto; }
+}
+@media (max-width: 900px) {
+  .library-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .library-scene-hud { top: 8px; left: 10px; padding: 6px 10px; border-radius: 12px; }
+  .library-room-name { font-size: 0.625rem; line-height: 1.2; margin-bottom: 3px; }
+  .library-scene-hud .timer-phase { font-size: 0.625rem; line-height: 1.2; }
+  .library-scene-hud .timer-display { margin-top: 2px; font-size: 1.85rem; }
+  .library-console { padding: 16px; }
+  .library-console .timer-stats { gap: 8px; }
+  .library-console .stat-pill { min-width: 90px; font-size: 0.8rem; }
+}
