@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{% block title %}수정 예시 문제집{% endblock %}</title>
     <link rel="stylesheet" href="/static/styles.css" />
+    {% block extra_head %}{% endblock %}
   </head>
   <body>
     <header class="site-header">
@@ -45,5 +46,6 @@
     </header>
     <main class="shell">{% block content %}{% endblock %}</main>
     <script src="/static/timer.js"></script>
+    {% block extra_scripts %}{% endblock %}
   </body>
 </html>

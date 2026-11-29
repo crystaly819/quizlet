@@ -19,6 +19,8 @@ def test_export_github_pages_site_writes_deck_and_question_data(temp_settings, t
     assert payload["decks"]
     assert (tmp_path / "docs" / "assets" / "styles.css").exists()
     assert (tmp_path / "docs" / ".nojekyll").exists()
+    for filename in ("library-scene.js", "library-scene.css", "library-background.png", "library-animals.png"):
+        assert (tmp_path / "docs" / "assets" / filename).exists()
 
     first_deck = payload["decks"][0]
     assert first_deck["approved_count"] >= 1

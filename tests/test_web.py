@@ -80,6 +80,12 @@ def test_web_flow_supports_study_and_review(temp_settings) -> None:
     assert "백색소음" in timer_response.text
     assert "비 오는 소리" in timer_response.text
     assert "시냇물" in timer_response.text
+    assert 'data-library-scene' in timer_response.text
+    assert 'data-library-motion-toggle' in timer_response.text
+    assert "한강뷰 도서관" in timer_response.text
+    assert client.get("/static/library-scene.js").status_code == 200
+    assert client.get("/static/library-background.png").status_code == 200
+    assert client.get("/static/library-animals.png").status_code == 200
 
     study_response = client.get("/decks/1/study?mode=all")
     assert study_response.status_code == 200
