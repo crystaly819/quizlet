@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>집중 타이머 | 수정 예시 문제집</title>
     <link rel="stylesheet" href="./assets/styles.css" />
-    <link rel="stylesheet" href="./assets/library-scene.css?v=20261129" />
+    <link rel="stylesheet" href="./assets/library-scene.css?v=20261129-scene" />
   </head>
   <body>
     <header class="site-header">
@@ -57,7 +57,7 @@
 
       <section class="timer-layout library-layout" data-focus-timer data-focus-minutes="90" data-break-minutes="15">
         <article class="timer-panel summary-card library-timer-panel">
-          <div class="library-scene" data-library-scene data-motion="off">
+          <div id="library-scene" class="library-scene" data-library-scene data-motion="off">
             <div class="library-illustration" role="img" aria-label="한강이 보이는 도서관에서 고양이, 토끼, 카피바라, 곰이 책을 읽으며 함께 공부하는 모습">
               <img class="library-background" src="./assets/library-background.png" alt="" width="1672" height="941" fetchpriority="high" />
               <span class="library-animal library-cat" aria-hidden="true"></span>
@@ -66,6 +66,7 @@
               <span class="library-animal library-bear" aria-hidden="true"></span>
               <img class="library-table-front" src="./assets/library-background.png" alt="" width="1672" height="941" aria-hidden="true" />
             </div>
+            <button class="library-close" type="button" data-library-close aria-label="전체보기 닫기">닫기 ×</button>
             <div class="library-scene-hud">
               <p class="library-room-name">한강뷰 도서관</p>
               <div class="timer-phase" data-timer-phase>집중 시간</div>
@@ -75,7 +76,10 @@
           <div class="timer-stack library-console">
             <div class="library-toolbar">
               <p>오늘도 같이, 한 장씩.</p>
-              <button class="button ghost compact" type="button" data-library-motion-toggle aria-pressed="false">움직임 켜기</button>
+              <div class="library-view-actions">
+                <button class="button compact" type="button" data-library-expand aria-controls="library-scene" aria-expanded="false">장면만 전체보기</button>
+                <button class="button ghost compact" type="button" data-library-motion-toggle aria-pressed="false">움직임 켜기</button>
+              </div>
             </div>
             <p class="timer-subtitle" data-timer-subtitle>준비되면 시작 버튼을 눌러 첫 집중 세션을 시작하세요.</p>
 
@@ -170,6 +174,6 @@
       </section>
     </main>
     <script src="./assets/timer.js"></script>
-    <script src="./assets/library-scene.js?v=20261129"></script>
+    <script src="./assets/library-scene.js?v=20261129-scene"></script>
   </body>
   </html>
