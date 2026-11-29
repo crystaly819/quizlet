@@ -89,6 +89,57 @@
 .library-console .timer-controls { position: relative; z-index: 1; }
 .library-console button:disabled { opacity: 0.65; cursor: default; }
 
+.library-view-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.library-close { display: none; }
+
+.library-scene.is-expanded {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100vw;
+  height: 100dvh;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: #151b17;
+}
+
+.library-scene.is-expanded .library-illustration {
+  inset: auto;
+  top: 50%;
+  left: 50%;
+  width: min(100vw, 177.777778dvh);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  transform: translate(-50%, -50%);
+}
+
+.library-scene.is-expanded .library-scene-hud { display: none; }
+.library-scene::backdrop { background: #151b17; }
+
+.library-scene.is-expanded .library-close {
+  display: inline-flex;
+  position: absolute;
+  z-index: 5;
+  top: 16px;
+  right: 16px;
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  background: rgba(21, 27, 23, 0.7);
+  color: white;
+  font: inherit;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+
+.library-scene.is-expanded:hover .library-close,
+.library-scene.is-expanded .library-close:focus-visible { opacity: 1; }
+
+@media (hover: none) {
+  .library-scene.is-expanded .library-close { opacity: 1; }
+}
+
 @keyframes library-breathe {
   0%, 100% { transform: translateY(0) rotate(-0.45deg); }
   50% { transform: translateY(-2px) rotate(0.5deg); }
