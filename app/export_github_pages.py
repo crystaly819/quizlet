@@ -146,6 +146,8 @@ def export_github_pages_site(settings: Settings, output_dir: Path) -> Path:
 
     shutil.copyfile(settings.static_dir / "styles.css", assets_dir / "styles.css")
     shutil.copyfile(settings.static_dir / "timer.js", assets_dir / "timer.js")
+    for filename in ("library-scene.css", "library-scene.js", "library-background.png", "library-animals.png"):
+        shutil.copyfile(settings.static_dir / filename, assets_dir / filename)
     (output_dir / ".nojekyll").write_text("", encoding="utf-8")
 
     with session_scope() as session:
