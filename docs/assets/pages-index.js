@@ -13,7 +13,7 @@ function resolveSiteAsset(relativePath) {
 async function loadDeckData() {
   const [response, ownResponse] = await Promise.all([
     fetch(resolveSiteAsset("data/app-data.json?v=20261205-rebuild1")),
-    fetch(resolveSiteAsset("data/own-questions.json?v=20261205-own1")),
+    fetch(resolveSiteAsset("data/own-questions.json?v=20261205-own2"), { cache: "no-store" }),
   ]);
   if (!response.ok || !ownResponse.ok) throw new Error("정적 문제 데이터를 불러오지 못했습니다.");
   const data = await response.json();
@@ -97,3 +97,4 @@ loadDeckData()
       </article>
     `;
   });
+
