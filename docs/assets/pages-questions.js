@@ -63,7 +63,8 @@ if (questionListRoot) {
       stem.textContent = question.stem;
       const page = document.createElement("span");
       page.className = "deck-meta";
-      page.textContent = `p.${question.page_number}`;
+      const typeLabel = question.question_kind === "true_false" ? "OX형" : "단답형";
+      page.textContent = `${question.chapter || ""} · ${typeLabel} · p.${question.page_number}`;
       content.appendChild(stem);
       content.appendChild(page);
       const status = document.createElement("span");
@@ -87,7 +88,7 @@ if (questionListRoot) {
   window.addEventListener("pageshow", renderList);
   window.addEventListener("storage", renderList);
 
-  fetch(new URL("./data/app-data.json", window.location.href))
+  fetch(new URL("./data/app-data.json?v=20261205-rebuild1", window.location.href))
     .then((response) => {
       if (!response.ok) throw new Error("문제 목록을 불러오지 못했습니다. 새로고침해 주세요.");
       return response.json();

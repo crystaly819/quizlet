@@ -26,8 +26,11 @@ if (studyRoot) {
   const progressSummaryEl = document.querySelector("[data-progress-summary]");
   const progressDetailEl = document.querySelector("[data-progress-detail]");
   const numberEl = document.getElementById("question-number");
+  const chapterEl = document.getElementById("question-chapter");
   const pageEl = document.getElementById("question-page");
   const stemEl = document.getElementById("question-stem");
+  const questionSourceEl = document.getElementById("question-source");
+  const answerSourceEl = document.getElementById("answer-source");
   const choiceListEl = document.getElementById("choice-list");
   const shortAnswerFormEl = document.getElementById("short-answer-form");
   const shortAnswerInputEl = document.getElementById("short-answer-input");
@@ -74,10 +77,6 @@ if (studyRoot) {
     } catch (error) {
       // Ignore storage failures and keep the page usable for the current session.
     }
-  }
-
-  function normalizeAnswerText(value) {
-    return (value || "").toLowerCase().replace(/\s+/g, "");
   }
 
   function deckStudyLink(slug, currentMode) {
@@ -152,6 +151,8 @@ if (studyRoot) {
     explanationToggleEl.textContent = "해설 보기";
     explanationTextEl.classList.add("hidden");
     explanationTextEl.textContent = "";
+    answerSourceEl.innerHTML = "";
+    answerSourceEl.classList.add("hidden");
     nextButton.classList.add("hidden");
   }
 
@@ -172,12 +173,83 @@ if (studyRoot) {
   }
 
   function resetPreview() {
+    previewEl.innerHTML = "";
+    previewEl.dataset.ready = "false";
+    previewEl.dataset.cropBox = "";
+    previewEl.style.aspectRatio = "";
     previewEl.classList.add("hidden");
-    previewEl.removeAttribute("src");
     previewToggleEl.disabled = true;
     previewToggleEl.textContent = "원문 보기";
     previewEmptyEl.textContent = "원문은 기본으로 숨겨져 있습니다.";
     previewEmptyEl.classList.remove("hidden");
+  }
+
+  function setSourceCrop(container, sourcePath, box, altText) {
+    container.innerHTML = "";
+    container.dataset.ready = "false";
+    container.dataset.cropBox = box ? JSON.stringify(box) : "";
+    container.style.aspectRatio = box ? `${box.width} / ${box.height}` : "";
+    if (!sourcePath) return false;
+
+    const image = document.createElement("img");
+    image.alt = altText;
+    image.draggable = false;
+    image.src = resolveSiteAsset(sourcePath);
+    if (box) {
+      image.className = "source-crop-image";
+      image.addEventListener("load", () => fitSourceCrop(container));
+    } else {
+      image.className = "source-preview-image";
+    }
+    container.appendChild(image);
+    container.dataset.ready = "true";
+    return true;
+  }
+
+  function fitSourceCrop(container) {
+    const image = container.querySelector(".source-crop-image");
+    if (!image || !container.clientWidth) return;
+    let box;
+    try {
+      box = JSON.parse(container.dataset.cropBox || "null");
+    } catch (error) {
+      return;
+    }
+    if (!box?.width || !box?.page_width) return;
+    const scale = container.clientWidth / box.width;
+    image.style.width = `${box.page_width * scale}px`;
+    image.style.height = `${box.page_height * scale}px`;
+    image.style.left = `${-box.x * scale}px`;
+    image.style.top = `${-box.y * scale}px`;
+  }
+
+  function showAnswerSource() {
+    if (!currentQuestion?.answer_image_src) return;
+    const hasCrop = setSourceCrop(
+      answerSourceEl,
+      currentQuestion.answer_image_src,
+      currentQuestion.answer_image_box,
+      "정답 및 해설 원문"
+    );
+    answerSourceEl.classList.toggle("hidden", !hasCrop);
+    fitSourceCrop(answerSourceEl);
+  }
+
+  function renderSelfGradeControls() {
+    flashcardControlsEl.classList.remove("hidden");
+    flashcardControlsEl.innerHTML = "";
+    const correctButton = document.createElement("button");
+    correctButton.type = "button";
+    correctButton.className = "button";
+    correctButton.textContent = "맞았음";
+    correctButton.addEventListener("click", () => submitFlashcardResult(true));
+
+    const wrongButton = document.createElement("button");
+    wrongButton.type = "button";
+    wrongButton.className = "button ghost";
+    wrongButton.textContent = "틀렸음";
+    wrongButton.addEventListener("click", () => submitFlashcardResult(false));
+    flashcardControlsEl.append(correctButton, wrongButton);
   }
 
   function updatePreviewAutoToggleLabel() {
@@ -185,12 +257,13 @@ if (studyRoot) {
   }
 
   function showPreview() {
-    if (!previewEl.getAttribute("src")) {
+    if (previewEl.dataset.ready !== "true") {
       return;
     }
     previewEl.classList.remove("hidden");
     previewEmptyEl.classList.add("hidden");
     previewToggleEl.textContent = "원문 숨기기";
+    fitSourceCrop(previewEl);
   }
 
   function hidePreview() {
@@ -201,7 +274,7 @@ if (studyRoot) {
   }
 
   function applyPreviewVisibility() {
-    if (!previewEl.getAttribute("src")) {
+    if (previewEl.dataset.ready !== "true") {
       hidePreview();
       return;
     }
@@ -219,7 +292,7 @@ if (studyRoot) {
       previewEmptyEl.textContent = "이 문항은 정적 export에 포함된 원문 미리보기가 없습니다.";
       return;
     }
-    previewEl.src = resolveSiteAsset(question.preview_src);
+    setSourceCrop(previewEl, question.preview_src, question.preview_box, "문항 원문 미리보기");
     previewToggleEl.disabled = false;
     applyPreviewVisibility();
   }
@@ -227,8 +300,11 @@ if (studyRoot) {
   function setEmptyState(message) {
     currentQuestion = null;
     numberEl.textContent = "문항 없음";
+    chapterEl.textContent = "";
     pageEl.textContent = "";
     stemEl.textContent = "";
+    questionSourceEl.innerHTML = "";
+    questionSourceEl.classList.add("hidden");
     resetAnswerInputs();
     resetFeedback();
     resetReviewIndicators();
@@ -276,7 +352,10 @@ if (studyRoot) {
   }
 
   function renderChoices(question) {
-    for (const choice of question.choices) {
+    const choices = question.question_kind === "true_false" && !question.choices?.length
+      ? [{ index: 1, text: "O" }, { index: 2, text: "X" }]
+      : question.choices || [];
+    for (const choice of choices) {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "choice-button";
@@ -305,8 +384,17 @@ if (studyRoot) {
       window.history.replaceState({}, "", `${deckStudyLink(deckSlug, mode)}&question=${encodeURIComponent(question.key)}&order=list`);
     }
     numberEl.textContent = `${question.number}번`;
+    chapterEl.textContent = question.chapter || "";
     pageEl.textContent = `p.${question.page_number}`;
     stemEl.textContent = question.stem;
+    const hasQuestionSource = setSourceCrop(
+      questionSourceEl,
+      question.preview_src,
+      question.preview_box,
+      "문제 원문"
+    );
+    questionSourceEl.classList.toggle("hidden", !hasQuestionSource || !question.preview_box);
+    fitSourceCrop(questionSourceEl);
     configurePreview(question);
     if (question.manual_reviewed) {
       manualReviewBadgeEl.classList.remove("hidden");
@@ -364,25 +452,10 @@ if (studyRoot) {
 
   function revealFlashcardAnswer() {
     if (!currentQuestion) return;
-    showFeedback(`정답: ${currentQuestion.correct_text || "정답 없음"}`, "reveal");
+    showFeedback(currentQuestion.correct_text ? `정답: ${currentQuestion.correct_text}` : "원문 정답을 확인하세요.", "reveal");
+    showAnswerSource();
     maybeShowExplanation(currentQuestion.explanation_text);
-    flashcardControlsEl.classList.remove("hidden");
-    flashcardControlsEl.innerHTML = "";
-
-    const correctButton = document.createElement("button");
-    correctButton.type = "button";
-    correctButton.className = "button";
-    correctButton.textContent = "맞았음";
-    correctButton.addEventListener("click", () => submitFlashcardResult(true));
-
-    const wrongButton = document.createElement("button");
-    wrongButton.type = "button";
-    wrongButton.className = "button ghost";
-    wrongButton.textContent = "틀렸음";
-    wrongButton.addEventListener("click", () => submitFlashcardResult(false));
-
-    flashcardControlsEl.appendChild(correctButton);
-    flashcardControlsEl.appendChild(wrongButton);
+    renderSelfGradeControls();
     disableChoiceButtons();
   }
 
@@ -390,10 +463,11 @@ if (studyRoot) {
     if (!currentQuestion) return;
     updateQuestionRecord(currentQuestion, wasCorrect);
     flashcardControlsEl.classList.add("hidden");
+    const answerLabel = currentQuestion.correct_text || currentQuestion.answer_text;
     showFeedback(
       wasCorrect
-        ? `정답을 맞혔다고 체크했습니다. 정답: ${currentQuestion.correct_text || ""}`
-        : `오답노트에 기록했습니다. 정답: ${currentQuestion.correct_text || ""}`,
+        ? `정답을 맞혔다고 체크했습니다.${answerLabel ? ` 정답: ${answerLabel}` : ""}`
+        : `오답노트에 기록했습니다.${answerLabel ? ` 정답: ${answerLabel}` : ""}`,
       wasCorrect ? "correct" : "incorrect"
     );
     maybeShowExplanation(currentQuestion.explanation_text);
@@ -405,6 +479,13 @@ if (studyRoot) {
     let isCorrect = false;
 
     if (currentQuestion.question_kind === "true_false") {
+      if (![1, 2].includes(currentQuestion.correct_index)) {
+        showFeedback("정답 원문을 확인한 뒤 채점해 주세요.", "reveal");
+        disableChoiceButtons();
+        showAnswerSource();
+        renderSelfGradeControls();
+        return;
+      }
       isCorrect = selectedIndex === currentQuestion.correct_index;
       showFeedback(
         isCorrect
@@ -424,6 +505,7 @@ if (studyRoot) {
 
     disableChoiceButtons();
     updateQuestionRecord(currentQuestion, isCorrect);
+    showAnswerSource();
     maybeShowExplanation(currentQuestion.explanation_text);
     nextButton.classList.remove("hidden");
   }
@@ -464,18 +546,12 @@ if (studyRoot) {
       return;
     }
 
-    const isCorrect = normalizeAnswerText(submitted) === normalizeAnswerText(currentQuestion.answer_text);
     shortAnswerInputEl.disabled = true;
     shortAnswerSubmitEl.disabled = true;
-    updateQuestionRecord(currentQuestion, isCorrect);
-    showFeedback(
-      isCorrect
-        ? `정답입니다. 정답: ${currentQuestion.correct_text}`
-        : `오답입니다. 정답은 ${currentQuestion.correct_text}`,
-      isCorrect ? "correct" : "incorrect"
-    );
+    showFeedback("답안을 적었습니다. 원문 정답을 확인하고 채점해 주세요.", "reveal");
+    showAnswerSource();
     maybeShowExplanation(currentQuestion.explanation_text);
-    nextButton.classList.remove("hidden");
+    renderSelfGradeControls();
   }
 
   explanationToggleEl.addEventListener("click", () => {
@@ -485,7 +561,7 @@ if (studyRoot) {
   });
 
   previewToggleEl.addEventListener("click", () => {
-    if (previewToggleEl.disabled || !previewEl.getAttribute("src")) {
+    if (previewToggleEl.disabled || previewEl.dataset.ready !== "true") {
       return;
     }
 
@@ -512,9 +588,14 @@ if (studyRoot) {
   shortAnswerFormEl.addEventListener("submit", submitShortAnswer);
   multiSelectSubmitEl.addEventListener("click", submitMultiSelect);
   nextButton.addEventListener("click", loadNextQuestion);
+  window.addEventListener("resize", () => {
+    fitSourceCrop(questionSourceEl);
+    fitSourceCrop(answerSourceEl);
+    fitSourceCrop(previewEl);
+  });
   updatePreviewAutoToggleLabel();
 
-  fetch(resolveSiteAsset("data/app-data.json"))
+  fetch(resolveSiteAsset("data/app-data.json?v=20261205-rebuild1"))
     .then((response) => {
       if (!response.ok) {
         throw new Error("정적 문제 데이터를 불러오지 못했습니다.");

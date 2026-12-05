@@ -11,7 +11,7 @@ function resolveSiteAsset(relativePath) {
 }
 
 async function loadDeckData() {
-  const response = await fetch(resolveSiteAsset("data/app-data.json"));
+  const response = await fetch(resolveSiteAsset("data/app-data.json?v=20261205-rebuild1"));
   if (!response.ok) {
     throw new Error("정적 문제 데이터를 불러오지 못했습니다.");
   }

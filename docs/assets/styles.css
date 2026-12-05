@@ -508,6 +508,35 @@ h2 {
   align-content: start;
 }
 
+.source-crop {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(217, 207, 191, 0.8);
+  border-radius: 14px;
+  background: #fff;
+}
+
+.source-crop-image {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+.source-preview-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#question-source {
+  margin: 0 0 20px;
+}
+
+#answer-source {
+  margin-top: 14px;
+}
+
 .question-head {
   justify-content: space-between;
   color: var(--muted);
@@ -592,13 +621,6 @@ h2 {
 
 .preview-panel h2 {
   margin-bottom: 12px;
-}
-
-.preview-image {
-  width: 100%;
-  border-radius: 18px;
-  border: 1px solid rgba(217, 207, 191, 0.8);
-  background: white;
 }
 
 .explanation-box {
