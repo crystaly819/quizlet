@@ -64,7 +64,9 @@ if (questionListRoot) {
       const page = document.createElement("span");
       page.className = "deck-meta";
       const typeLabel = question.question_kind === "true_false" ? "OX형" : "단답형";
-      page.textContent = `${question.chapter || ""} · ${typeLabel} · p.${question.page_number}`;
+      page.textContent = question.chapter
+        ? `${question.chapter} · ${typeLabel} · p.${question.page_number}`
+        : `p.${question.page_number}`;
       content.appendChild(stem);
       content.appendChild(page);
       const status = document.createElement("span");

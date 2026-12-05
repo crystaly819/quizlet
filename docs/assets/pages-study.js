@@ -548,6 +548,18 @@ if (studyRoot) {
 
     shortAnswerInputEl.disabled = true;
     shortAnswerSubmitEl.disabled = true;
+    if (!currentQuestion.answer_image_src) {
+      const normalize = (value) => (value || "").toLowerCase().replace(/\s+/g, "");
+      const isCorrect = normalize(submitted) === normalize(currentQuestion.answer_text);
+      updateQuestionRecord(currentQuestion, isCorrect);
+      showFeedback(
+        isCorrect ? `정답입니다. 정답: ${currentQuestion.correct_text}` : `오답입니다. 정답은 ${currentQuestion.correct_text}`,
+        isCorrect ? "correct" : "incorrect"
+      );
+      maybeShowExplanation(currentQuestion.explanation_text);
+      nextButton.classList.remove("hidden");
+      return;
+    }
     showFeedback("답안을 적었습니다. 원문 정답을 확인하고 채점해 주세요.", "reveal");
     showAnswerSource();
     maybeShowExplanation(currentQuestion.explanation_text);
