@@ -100,7 +100,7 @@ if (questionListRoot) {
       return response.json();
     })
     .then(async (data) => {
-      const ownResponse = await fetch(new URL("./data/own-questions.json?v=20261205-own1", window.location.href));
+      const ownResponse = await fetch(new URL("./data/own-questions.json?v=20261205-own2", window.location.href), { cache: "no-store" });
       if (!ownResponse.ok) throw new Error("자체문제 데이터를 불러오지 못했습니다.");
       const ownData = await ownResponse.json();
       data.decks.push(...ownData.decks);
@@ -123,3 +123,4 @@ if (questionListRoot) {
       emptyEl.classList.remove("hidden");
     });
 }
+
