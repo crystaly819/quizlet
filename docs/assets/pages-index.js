@@ -11,11 +11,15 @@ function resolveSiteAsset(relativePath) {
 }
 
 async function loadDeckData() {
-  const response = await fetch(resolveSiteAsset("data/app-data.json?v=20261205-rebuild1"));
-  if (!response.ok) {
-    throw new Error("정적 문제 데이터를 불러오지 못했습니다.");
-  }
-  return response.json();
+  const [response, ownResponse] = await Promise.all([
+    fetch(resolveSiteAsset("data/app-data.json?v=20261205-rebuild1")),
+    fetch(resolveSiteAsset("data/own-questions.json?v=20261205-own1")),
+  ]);
+  if (!response.ok || !ownResponse.ok) throw new Error("정적 문제 데이터를 불러오지 못했습니다.");
+  const data = await response.json();
+  const ownData = await ownResponse.json();
+  data.decks.push(...ownData.decks);
+  return data;
 }
 
 function loadProgressState() {
@@ -61,11 +65,14 @@ function renderDecks(data) {
 
   for (const deck of data.decks) {
     const summary = deckProgressSummary(deck, progress);
+    const deckMeta = deck.is_original
+      ? String(deck.question_count) + " questions · 자체 출제"
+      : String(deck.page_count) + " pages · " + String(deck.question_count) + " questions";
     const card = document.createElement("article");
     card.className = "deck-card";
     card.innerHTML = `
       <h2>${deck.title}</h2>
-      <p class="deck-meta">${deck.page_count} pages · ${deck.question_count} questions</p>
+      <p class="deck-meta">${deck.is_original ? (deck.question_count + ' questions · 자체 출제') : (deck.page_count + ' pages · ' + deck.question_count + ' questions')}</p>
       <p class="deck-meta">이 브라우저 기준 ${summary.seenCount}개 풀이 · 오답노트 ${summary.wrongCount}개</p>
       <div class="deck-actions">
         <a class="button" href="./questions.html?deck=${encodeURIComponent(deck.slug)}&mode=all">문제 목록</a>
