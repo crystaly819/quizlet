@@ -385,7 +385,7 @@ if (studyRoot) {
     }
     numberEl.textContent = `${question.number}번`;
     chapterEl.textContent = question.chapter || "";
-    pageEl.textContent = `p.${question.page_number}`;
+    pageEl.textContent = question.page_number ? `p.${question.page_number}` : "";
     stemEl.textContent = question.stem;
     const hasQuestionSource = setSourceCrop(
       questionSourceEl,
@@ -614,7 +614,11 @@ if (studyRoot) {
       }
       return response.json();
     })
-    .then((data) => {
+    .then(async (data) => {
+      const ownResponse = await fetch(resolveSiteAsset("data/own-questions.json?v=20261205-own1"));
+      if (!ownResponse.ok) throw new Error("자체문제 데이터를 불러오지 못했습니다.");
+      const ownData = await ownResponse.json();
+      data.decks.push(...ownData.decks);
       if (!deckSlug && data.decks.length > 0) {
         deckSlug = data.decks[0].slug;
         syncStudyUrl(deckSlug, mode);
