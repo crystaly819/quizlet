@@ -1,0 +1,3344 @@
+{
+  "generated_at": "2026-12-05",
+  "source_folders": [
+    "1회모고",
+    "2회모고",
+    "3회모규",
+    "세쀼25"
+  ],
+  "note": "네 모의고사 폴더의 형식과 회상 단서를 반영해 새로 쓴 5지선다형 문제. 원문은 복사하지 않았고 부족한 품질·분석·제제·유기화학은 핵심 개념으로 보완함.",
+  "decks": [
+    {
+      "id": "deck-own-questions",
+      "slug": "own-questions",
+      "title": "자체문제",
+      "is_original": true,
+      "page_count": null,
+      "question_count": 81,
+      "approved_count": 81,
+      "questions": [
+        {
+          "id": "own-001",
+          "key": "own-questions-001",
+          "number": 1,
+          "page_number": null,
+          "chapter": "1교시 · 약물기전 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "erm 유전자의 마크로라이드 내성 기전은?",
+          "answer_text": "23S rRNA 메틸화",
+          "explanation_text": "Erm은 23S rRNA를 메틸화해 마크로라이드 결합을 방해한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "23S rRNA 메틸화"
+            },
+            {
+              "index": 2,
+              "text": "30S 해리"
+            },
+            {
+              "index": 3,
+              "text": "세포벽 억제"
+            },
+            {
+              "index": 4,
+              "text": "DNA gyrase 억제"
+            },
+            {
+              "index": 5,
+              "text": "엽산 억제"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "23S rRNA 메틸화",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-002",
+          "key": "own-questions-002",
+          "number": 2,
+          "page_number": null,
+          "chapter": "1교시 · 생약화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "스쿠알렌의 탄소 수와 분류는?",
+          "answer_text": "C30 트리테르펜",
+          "explanation_text": "스쿠알렌은 C30 트리테르펜이며 스테롤 생합성의 전구체다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "C15 세스퀴테르펜"
+            },
+            {
+              "index": 2,
+              "text": "C20 디테르펜"
+            },
+            {
+              "index": 3,
+              "text": "C30 트리테르펜"
+            },
+            {
+              "index": 4,
+              "text": "C40 테트라테르펜"
+            },
+            {
+              "index": 5,
+              "text": "C10 모노테르펜"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "C30 트리테르펜",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-003",
+          "key": "own-questions-003",
+          "number": 3,
+          "page_number": null,
+          "chapter": "1교시 · 생약학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "삼칠(Panax notoginseng)의 대표 사포닌 성분은?",
+          "answer_text": "Notoginsenoside R1",
+          "explanation_text": "Notoginsenoside R1은 삼칠을 대표하는 사포닌 성분 중 하나다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Notoginsenoside R1"
+            },
+            {
+              "index": 2,
+              "text": "Arbutin"
+            },
+            {
+              "index": 3,
+              "text": "Sennoside A"
+            },
+            {
+              "index": 4,
+              "text": "Glycyrrhizin"
+            },
+            {
+              "index": 5,
+              "text": "Podophyllotoxin"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Notoginsenoside R1",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-004",
+          "key": "own-questions-004",
+          "number": 4,
+          "page_number": null,
+          "chapter": "1교시 · 생리학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "표피에서 멜라닌을 합성하는 세포는?",
+          "answer_text": "멜라닌세포",
+          "explanation_text": "멜라닌세포가 멜라닌을 합성하고 멜라노좀으로 각질형성세포에 전달한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "각질형성세포"
+            },
+            {
+              "index": 2,
+              "text": "멜라닌세포"
+            },
+            {
+              "index": 3,
+              "text": "랑게르한스세포"
+            },
+            {
+              "index": 4,
+              "text": "메르켈세포"
+            },
+            {
+              "index": 5,
+              "text": "섬유아세포"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "멜라닌세포",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-005",
+          "key": "own-questions-005",
+          "number": 5,
+          "page_number": null,
+          "chapter": "1교시 · 신경생리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "공포와 정서적으로 중요한 자극 처리에 관여하는 구조는?",
+          "answer_text": "편도체",
+          "explanation_text": "편도체는 공포·정서 처리, 해마는 일화기억에 더 직접 관여한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "해마"
+            },
+            {
+              "index": 2,
+              "text": "편도체"
+            },
+            {
+              "index": 3,
+              "text": "브로카 영역"
+            },
+            {
+              "index": 4,
+              "text": "베르니케 영역"
+            },
+            {
+              "index": 5,
+              "text": "소뇌"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "편도체",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-006",
+          "key": "own-questions-006",
+          "number": 6,
+          "page_number": null,
+          "chapter": "1교시 · 신경생리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "좌측 일차 시각피질 병변으로 예상되는 시야 결손은?",
+          "answer_text": "양안 우측 시야 결손",
+          "explanation_text": "좌측 시각피질 손상은 우측 동측성 반맹을 일으킬 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "좌안 실명"
+            },
+            {
+              "index": 2,
+              "text": "우안 실명"
+            },
+            {
+              "index": 3,
+              "text": "양안 우측 시야 결손"
+            },
+            {
+              "index": 4,
+              "text": "양안 좌측 시야 결손"
+            },
+            {
+              "index": 5,
+              "text": "양안 중심시야만 보존"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "양안 우측 시야 결손",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-007",
+          "key": "own-questions-007",
+          "number": 7,
+          "page_number": null,
+          "chapter": "1교시 · 분석법 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "2.5–25 μm 중적외선 스펙트럼으로 확인하는 정보는?",
+          "answer_text": "작용기·결합 진동",
+          "explanation_text": "중적외선 흡수는 결합 진동에 관련되어 작용기와 구조 확인에 유용하다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "결정 격자 간격만"
+            },
+            {
+              "index": 2,
+              "text": "작용기·결합 진동"
+            },
+            {
+              "index": 3,
+              "text": "세균 수"
+            },
+            {
+              "index": 4,
+              "text": "원소 원자량"
+            },
+            {
+              "index": 5,
+              "text": "삼투압"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "작용기·결합 진동",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-008",
+          "key": "own-questions-008",
+          "number": 8,
+          "page_number": null,
+          "chapter": "1교시 · 미생물학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "홍역 발진 전에 구강 점막에서 나타날 수 있는 소견은?",
+          "answer_text": "코플릭 반점",
+          "explanation_text": "코플릭 반점은 홍역 전구기에 협점막에서 나타날 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "코플릭 반점"
+            },
+            {
+              "index": 2,
+              "text": "딸기혀"
+            },
+            {
+              "index": 3,
+              "text": "칸디다 백태"
+            },
+            {
+              "index": 4,
+              "text": "구강 수포"
+            },
+            {
+              "index": 5,
+              "text": "잇몸 비대"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "코플릭 반점",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-009",
+          "key": "own-questions-009",
+          "number": 9,
+          "page_number": null,
+          "chapter": "1교시 · 신경약리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "파킨슨병 루이소체의 주요 단백질은?",
+          "answer_text": "알파-시누클레인",
+          "explanation_text": "루이소체는 알파-시누클레인을 주요 구성 성분으로 포함한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "타우"
+            },
+            {
+              "index": 2,
+              "text": "알파-시누클레인"
+            },
+            {
+              "index": 3,
+              "text": "헌팅틴"
+            },
+            {
+              "index": 4,
+              "text": "디스트로핀"
+            },
+            {
+              "index": 5,
+              "text": "프리온"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "알파-시누클레인",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-010",
+          "key": "own-questions-010",
+          "number": 10,
+          "page_number": null,
+          "chapter": "1교시 · 내분비생리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "LH 자극으로 테스토스테론을 분비하는 고환 세포는?",
+          "answer_text": "레이디히",
+          "explanation_text": "레이디히 세포는 LH 자극에 반응해 테스토스테론을 분비한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "세르톨리"
+            },
+            {
+              "index": 2,
+              "text": "레이디히"
+            },
+            {
+              "index": 3,
+              "text": "정원세포"
+            },
+            {
+              "index": 4,
+              "text": "전립선 상피"
+            },
+            {
+              "index": 5,
+              "text": "부신 수질"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "레이디히",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-011",
+          "key": "own-questions-011",
+          "number": 11,
+          "page_number": null,
+          "chapter": "1교시 · 생화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "해당과정의 주요 속도조절 효소는?",
+          "answer_text": "PFK-1",
+          "explanation_text": "PFK-1은 해당과정의 핵심 조절점이다. ATP는 억제하고 AMP는 활성화한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "피루브산 키나아제"
+            },
+            {
+              "index": 2,
+              "text": "PFK-1"
+            },
+            {
+              "index": 3,
+              "text": "젖산 탈수소효소"
+            },
+            {
+              "index": 4,
+              "text": "글리코겐 인산화효소"
+            },
+            {
+              "index": 5,
+              "text": "G6PD"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "PFK-1",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-012",
+          "key": "own-questions-012",
+          "number": 12,
+          "page_number": null,
+          "chapter": "1교시 · 생화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "포도당 1분자 해당과정에서 세포질의 순 ATP 생성량은?",
+          "answer_text": "2",
+          "explanation_text": "해당과정은 4 ATP를 만들고 2 ATP를 소비해 순 2 ATP를 얻는다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "0"
+            },
+            {
+              "index": 2,
+              "text": "1"
+            },
+            {
+              "index": 3,
+              "text": "2"
+            },
+            {
+              "index": 4,
+              "text": "4"
+            },
+            {
+              "index": 5,
+              "text": "30"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "2",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-013",
+          "key": "own-questions-013",
+          "number": 13,
+          "page_number": null,
+          "chapter": "1교시 · 세포생물학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "세포질로 방출된 cytochrome c가 촉발하는 경로는?",
+          "answer_text": "내인성 세포자멸사",
+          "explanation_text": "Cytochrome c는 apoptosome을 형성해 caspase-9을 활성화한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "내인성 세포자멸사"
+            },
+            {
+              "index": 2,
+              "text": "세포벽 합성"
+            },
+            {
+              "index": 3,
+              "text": "DNA 복제"
+            },
+            {
+              "index": 4,
+              "text": "액틴 중합"
+            },
+            {
+              "index": 5,
+              "text": "리보솜 조립"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "내인성 세포자멸사",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-014",
+          "key": "own-questions-014",
+          "number": 14,
+          "page_number": null,
+          "chapter": "1교시 · 생화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Ceramide에 갈락토스 한 분자가 결합한 당지질은?",
+          "answer_text": "Cerebroside",
+          "explanation_text": "Cerebroside는 ceramide와 단당 하나로 이루어진다. Ganglioside는 시알산을 포함한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Ganglioside"
+            },
+            {
+              "index": 2,
+              "text": "Cerebroside"
+            },
+            {
+              "index": 3,
+              "text": "Sphingomyelin"
+            },
+            {
+              "index": 4,
+              "text": "Phosphatidylcholine"
+            },
+            {
+              "index": 5,
+              "text": "Cardiolipin"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "Cerebroside",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-015",
+          "key": "own-questions-015",
+          "number": 15,
+          "page_number": null,
+          "chapter": "1교시 · 유전학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "단백질의 alanine(A)이 threonine(T)으로 바뀐 변화는?",
+          "answer_text": "미스센스",
+          "explanation_text": "한 아미노산이 다른 아미노산으로 치환되면 미스센스 변화다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "무의미"
+            },
+            {
+              "index": 2,
+              "text": "미스센스"
+            },
+            {
+              "index": 3,
+              "text": "침묵"
+            },
+            {
+              "index": 4,
+              "text": "염색체 역위"
+            },
+            {
+              "index": 5,
+              "text": "복제수 변이"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "미스센스",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-016",
+          "key": "own-questions-016",
+          "number": 16,
+          "page_number": null,
+          "chapter": "1교시 · 생리학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Na⁺ 기울기로 포도당을 장 상피세포 안으로 함께 이동시키는 수송체는?",
+          "answer_text": "SGLT1",
+          "explanation_text": "SGLT1은 Na⁺ 기울기를 이용하는 2차 능동수송체다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "GLUT2"
+            },
+            {
+              "index": 2,
+              "text": "SGLT1"
+            },
+            {
+              "index": 3,
+              "text": "Na⁺/K⁺-ATPase"
+            },
+            {
+              "index": 4,
+              "text": "GLUT4"
+            },
+            {
+              "index": 5,
+              "text": "CFTR"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "SGLT1",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-017",
+          "key": "own-questions-017",
+          "number": 17,
+          "page_number": null,
+          "chapter": "1교시 · 면역학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "T세포가 성숙·선택되는 주요 기관은?",
+          "answer_text": "흉선",
+          "explanation_text": "T세포 전구세포는 골수에서 유래하지만 성숙은 주로 흉선에서 이루어진다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "골수"
+            },
+            {
+              "index": 2,
+              "text": "흉선"
+            },
+            {
+              "index": 3,
+              "text": "비장"
+            },
+            {
+              "index": 4,
+              "text": "림프절"
+            },
+            {
+              "index": 5,
+              "text": "간"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "흉선",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-018",
+          "key": "own-questions-018",
+          "number": 18,
+          "page_number": null,
+          "chapter": "1교시 · 세포생물학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "HAT 배지에서 aminopterin의 역할은?",
+          "answer_text": "de novo 뉴클레오타이드 합성 차단",
+          "explanation_text": "Aminopterin은 de novo 합성을 막아 salvage pathway 사용 세포를 선택한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "de novo 뉴클레오타이드 합성 차단"
+            },
+            {
+              "index": 2,
+              "text": "DNA 중합효소 활성화"
+            },
+            {
+              "index": 3,
+              "text": "RNA 분해"
+            },
+            {
+              "index": 4,
+              "text": "엽산 공급"
+            },
+            {
+              "index": 5,
+              "text": "번역 촉진"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "de novo 뉴클레오타이드 합성 차단",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-019",
+          "key": "own-questions-019",
+          "number": 19,
+          "page_number": null,
+          "chapter": "1교시 · 자율신경 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "교감신경 절전섬유가 신경절에서 분비하는 전달물질은?",
+          "answer_text": "아세틸콜린",
+          "explanation_text": "절전섬유는 아세틸콜린을 분비해 신경절 니코틴성 수용체를 활성화한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "노르에피네프린"
+            },
+            {
+              "index": 2,
+              "text": "아세틸콜린"
+            },
+            {
+              "index": 3,
+              "text": "도파민"
+            },
+            {
+              "index": 4,
+              "text": "세로토닌"
+            },
+            {
+              "index": 5,
+              "text": "글루타메이트"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "아세틸콜린",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-020",
+          "key": "own-questions-020",
+          "number": 20,
+          "page_number": null,
+          "chapter": "1교시 · 심혈관생리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "QRS 복합체가 나타내는 전기적 사건은?",
+          "answer_text": "심실 탈분극",
+          "explanation_text": "QRS 복합체는 심실 탈분극을 나타낸다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "심방 재분극"
+            },
+            {
+              "index": 2,
+              "text": "심실 탈분극"
+            },
+            {
+              "index": 3,
+              "text": "심실 재분극"
+            },
+            {
+              "index": 4,
+              "text": "동방결절 자동능"
+            },
+            {
+              "index": 5,
+              "text": "심방 수축"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "심실 탈분극",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-021",
+          "key": "own-questions-021",
+          "number": 21,
+          "page_number": null,
+          "chapter": "1교시 · 지질대사 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Apolipoprotein C-III의 대표 작용은?",
+          "answer_text": "LPL 억제로 중성지방 제거 지연",
+          "explanation_text": "ApoC-III는 LPL과 중성지방 풍부 입자 제거를 억제하는 방향으로 작용한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "LPL 억제로 중성지방 제거 지연"
+            },
+            {
+              "index": 2,
+              "text": "LCAT 활성화"
+            },
+            {
+              "index": 3,
+              "text": "LDL 수용체 증가"
+            },
+            {
+              "index": 4,
+              "text": "담즙산 합성 차단"
+            },
+            {
+              "index": 5,
+              "text": "지방산 산화 촉진"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "LPL 억제로 중성지방 제거 지연",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-022",
+          "key": "own-questions-022",
+          "number": 22,
+          "page_number": null,
+          "chapter": "1교시 · 분자생물학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "스테로이드 수용체에 대한 설명은?",
+          "answer_text": "세포 내에서 전사를 조절할 수 있다",
+          "explanation_text": "스테로이드 수용체는 세포 내 수용체이며 리간드 결합 후 전사를 조절할 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "세포막 GPCR로만 존재"
+            },
+            {
+              "index": 2,
+              "text": "세포 내에서 전사를 조절할 수 있다"
+            },
+            {
+              "index": 3,
+              "text": "막 이온통로만 연다"
+            },
+            {
+              "index": 4,
+              "text": "세포외기질에서만 호르몬 분해"
+            },
+            {
+              "index": 5,
+              "text": "번역을 직접 종결"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "세포 내에서 전사를 조절할 수 있다",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-023",
+          "key": "own-questions-023",
+          "number": 23,
+          "page_number": null,
+          "chapter": "1교시 · 생화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "자유 말단 Gly–Lys–Asp–Ala 펩타이드에서 N말단·Lys는 +1, C말단·Asp는 −1이다. 순전하는?",
+          "answer_text": "0",
+          "explanation_text": "전하 합은 +1+1−1−1=0이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "+2"
+            },
+            {
+              "index": 2,
+              "text": "+1"
+            },
+            {
+              "index": 3,
+              "text": "0"
+            },
+            {
+              "index": 4,
+              "text": "−1"
+            },
+            {
+              "index": 5,
+              "text": "−2"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "0",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-024",
+          "key": "own-questions-024",
+          "number": 24,
+          "page_number": null,
+          "chapter": "2교시 · 유기화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "CIP 규칙으로 R/S를 정할 때 치환기 우선순위를 정하는 기준은?",
+          "answer_text": "직접 결합 원자의 원자번호",
+          "explanation_text": "CIP 우선순위는 입체중심에 직접 결합한 원자의 원자번호를 비교한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "분자량"
+            },
+            {
+              "index": 2,
+              "text": "직접 결합 원자의 원자번호"
+            },
+            {
+              "index": 3,
+              "text": "광회전값"
+            },
+            {
+              "index": 4,
+              "text": "결합 길이"
+            },
+            {
+              "index": 5,
+              "text": "끓는점"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "직접 결합 원자의 원자번호",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-025",
+          "key": "own-questions-025",
+          "number": 25,
+          "page_number": null,
+          "chapter": "2교시 · 유기화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "PCC를 1차 알코올에 무수 조건으로 사용했을 때 주생성물은?",
+          "answer_text": "알데하이드",
+          "explanation_text": "PCC는 1차 알코올을 보통 알데하이드까지 산화한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "카복실산"
+            },
+            {
+              "index": 2,
+              "text": "알데하이드"
+            },
+            {
+              "index": 3,
+              "text": "알켄"
+            },
+            {
+              "index": 4,
+              "text": "에터"
+            },
+            {
+              "index": 5,
+              "text": "알케인"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "알데하이드",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-026",
+          "key": "own-questions-026",
+          "number": 26,
+          "page_number": null,
+          "chapter": "2교시 · 유기화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "카보닐 탄소의 혼성화와 배열은?",
+          "answer_text": "sp² 평면 삼각형",
+          "explanation_text": "카보닐 탄소는 sp² 혼성으로 설명한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "sp³ 정사면체"
+            },
+            {
+              "index": 2,
+              "text": "sp² 평면 삼각형"
+            },
+            {
+              "index": 3,
+              "text": "sp 선형"
+            },
+            {
+              "index": 4,
+              "text": "sp³ 피라미드"
+            },
+            {
+              "index": 5,
+              "text": "혼성화 없음"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "sp² 평면 삼각형",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-027",
+          "key": "own-questions-027",
+          "number": 27,
+          "page_number": null,
+          "chapter": "2교시 · 유기화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "펩타이드 C–N 결합 회전이 제한되는 이유는?",
+          "answer_text": "공명으로 부분 이중결합 성격",
+          "explanation_text": "질소 비공유전자쌍의 공명이 C–N에 부분 이중결합 성격을 준다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "질소가 항상 sp³"
+            },
+            {
+              "index": 2,
+              "text": "공명으로 부분 이중결합 성격"
+            },
+            {
+              "index": 3,
+              "text": "전기음성도가 같음"
+            },
+            {
+              "index": 4,
+              "text": "이온결합"
+            },
+            {
+              "index": 5,
+              "text": "물 분자가 고정"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "공명으로 부분 이중결합 성격",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-028",
+          "key": "own-questions-028",
+          "number": 28,
+          "page_number": null,
+          "chapter": "2교시 · 유기화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "에스터가 아마이드보다 일반적으로 가수분해되기 쉬운 이유는?",
+          "answer_text": "아마이드 질소의 공명 전자 공여가 카보닐을 안정화",
+          "explanation_text": "아마이드 질소의 공명 전자 공여가 카보닐을 안정화하고 반응을 느리게 한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "아마이드에 카보닐 없음"
+            },
+            {
+              "index": 2,
+              "text": "아마이드 질소의 공명 전자 공여가 카보닐을 안정화"
+            },
+            {
+              "index": 3,
+              "text": "에스터가 질소 포함"
+            },
+            {
+              "index": 4,
+              "text": "아마이드 탄소가 sp"
+            },
+            {
+              "index": 5,
+              "text": "에스터가 물과 상호작용 못함"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "아마이드 질소의 공명 전자 공여가 카보닐을 안정화",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-029",
+          "key": "own-questions-029",
+          "number": 29,
+          "page_number": null,
+          "chapter": "2교시 · 유기화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "일반 에터 R–O–R′의 산소 원자 혼성화는?",
+          "answer_text": "sp³",
+          "explanation_text": "일반 에터 산소는 두 σ 결합과 두 비공유전자쌍을 가져 sp³로 설명한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "sp"
+            },
+            {
+              "index": 2,
+              "text": "sp²"
+            },
+            {
+              "index": 3,
+              "text": "sp³"
+            },
+            {
+              "index": 4,
+              "text": "d²sp³"
+            },
+            {
+              "index": 5,
+              "text": "혼성 오비탈 없음"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "sp³",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-030",
+          "key": "own-questions-030",
+          "number": 30,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "희석 용액에서 흡광도가 농도에 비례하는 법칙은?",
+          "answer_text": "Beer–Lambert",
+          "explanation_text": "Beer–Lambert 법칙 A=εlc는 일정 조건에서 흡광도와 농도의 비례를 나타낸다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "헨리"
+            },
+            {
+              "index": 2,
+              "text": "Beer–Lambert"
+            },
+            {
+              "index": 3,
+              "text": "Raoult"
+            },
+            {
+              "index": 4,
+              "text": "Henderson–Hasselbalch"
+            },
+            {
+              "index": 5,
+              "text": "Nernst"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "Beer–Lambert",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-031",
+          "key": "own-questions-031",
+          "number": 31,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "UV-Vis 정량 검량선의 적절한 축은?",
+          "answer_text": "흡광도 대 농도",
+          "explanation_text": "표준액의 흡광도-농도 검량선으로 미지 시료 농도를 추정한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "흡광도 대 농도"
+            },
+            {
+              "index": 2,
+              "text": "파장 대 분자량"
+            },
+            {
+              "index": 3,
+              "text": "pH 대 점도"
+            },
+            {
+              "index": 4,
+              "text": "굴절률 대 분자식"
+            },
+            {
+              "index": 5,
+              "text": "용해도 대 입자 모양"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "흡광도 대 농도",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-032",
+          "key": "own-questions-032",
+          "number": 32,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "중적외선(IR) 분광법이 주는 정보는?",
+          "answer_text": "결합·작용기 진동",
+          "explanation_text": "IR 흡수는 분자 결합 진동에 관련되어 작용기 확인에 유용하다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "결합·작용기 진동"
+            },
+            {
+              "index": 2,
+              "text": "미생물 수"
+            },
+            {
+              "index": 3,
+              "text": "붕해 시간"
+            },
+            {
+              "index": 4,
+              "text": "동위원소 비율만"
+            },
+            {
+              "index": 5,
+              "text": "입자 개수"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "결합·작용기 진동",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-033",
+          "key": "own-questions-033",
+          "number": 33,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "EDTA 착화 적정에서 금속 이온과 EDTA의 보통 몰비는?",
+          "answer_text": "1:1",
+          "explanation_text": "EDTA 한 분자는 보통 금속 이온 한 개와 킬레이트 착물을 만든다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "1:1"
+            },
+            {
+              "index": 2,
+              "text": "1:2"
+            },
+            {
+              "index": 3,
+              "text": "2:1"
+            },
+            {
+              "index": 4,
+              "text": "3:1"
+            },
+            {
+              "index": 5,
+              "text": "전하에 따라 항상 다름"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "1:1",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-034",
+          "key": "own-questions-034",
+          "number": 34,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "난용성 염에서 Q가 Ksp보다 커지면?",
+          "answer_text": "침전 형성",
+          "explanation_text": "Q>Ksp이면 과포화 상태라 침전이 생기는 방향으로 진행할 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "침전 형성"
+            },
+            {
+              "index": 2,
+              "text": "모든 고체 용해"
+            },
+            {
+              "index": 3,
+              "text": "용해도 무한대"
+            },
+            {
+              "index": 4,
+              "text": "이온 전하 변화"
+            },
+            {
+              "index": 5,
+              "text": "용매 증발"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "침전 형성",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-035",
+          "key": "own-questions-035",
+          "number": 35,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "분자량 200 g/mol인 물질 2 g을 최종 부피 100 mL로 만들었다. 몰농도는?",
+          "answer_text": "0.10 M",
+          "explanation_text": "0.010 mol/0.100 L=0.10 mol/L다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "0.01 M"
+            },
+            {
+              "index": 2,
+              "text": "0.10 M"
+            },
+            {
+              "index": 3,
+              "text": "1.0 M"
+            },
+            {
+              "index": 4,
+              "text": "10 M"
+            },
+            {
+              "index": 5,
+              "text": "20 M"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "0.10 M",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-036",
+          "key": "own-questions-036",
+          "number": 36,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "25°C에서 1전자 반응의 Nernst 식은?",
+          "answer_text": "E=E°−0.0592 log Q",
+          "explanation_text": "25°C에서 1전자 반응은 E=E°−0.0592 log Q(V)로 표현된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "E=E°−0.0592 log Q"
+            },
+            {
+              "index": 2,
+              "text": "E=E°+RT/Q"
+            },
+            {
+              "index": 3,
+              "text": "E=pKa+log C"
+            },
+            {
+              "index": 4,
+              "text": "E=Ksp×Q"
+            },
+            {
+              "index": 5,
+              "text": "E=εlc"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "E=E°−0.0592 log Q",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-037",
+          "key": "own-questions-037",
+          "number": 37,
+          "page_number": null,
+          "chapter": "2교시 · 분석화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "정상상에서 실리카겔 고정상을 사용할 때 일반 경향은?",
+          "answer_text": "극성 분석물이 더 오래 머문다",
+          "explanation_text": "극성 실리카와 분석물 간 상호작용으로 극성 물질은 더 오래 머무는 경향이 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "극성 분석물이 더 오래 머문다"
+            },
+            {
+              "index": 2,
+              "text": "비극성만 흡착"
+            },
+            {
+              "index": 3,
+              "text": "머무름 시간 동일"
+            },
+            {
+              "index": 4,
+              "text": "극성 물질 미검출"
+            },
+            {
+              "index": 5,
+              "text": "이동상 조성 무관"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "극성 분석물이 더 오래 머문다",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-038",
+          "key": "own-questions-038",
+          "number": 38,
+          "page_number": null,
+          "chapter": "2교시 · 제제·멸균 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "미생물 수를 90% 줄이는 데 필요한 시간은?",
+          "answer_text": "D값",
+          "explanation_text": "D값은 특정 조건에서 미생물 수를 1 log 감소시키는 시간이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "D값"
+            },
+            {
+              "index": 2,
+              "text": "Z값"
+            },
+            {
+              "index": 3,
+              "text": "F값"
+            },
+            {
+              "index": 4,
+              "text": "반감기"
+            },
+            {
+              "index": 5,
+              "text": "용출시간"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "D값",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-039",
+          "key": "own-questions-039",
+          "number": 39,
+          "page_number": null,
+          "chapter": "2교시 · 품질·허가 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "CTD에서 품질 자료와 비임상 자료의 모듈은?",
+          "answer_text": "모듈 3=품질, 모듈 4=비임상",
+          "explanation_text": "CTD 모듈 3은 품질, 모듈 4는 비임상, 모듈 5는 임상 자료다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "모듈 3=품질, 모듈 4=비임상"
+            },
+            {
+              "index": 2,
+              "text": "3=임상, 4=품질"
+            },
+            {
+              "index": 3,
+              "text": "3=비임상, 4=임상"
+            },
+            {
+              "index": 4,
+              "text": "3=행정, 4=임상"
+            },
+            {
+              "index": 5,
+              "text": "3=시판 후, 4=품질"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "모듈 3=품질, 모듈 4=비임상",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-040",
+          "key": "own-questions-040",
+          "number": 40,
+          "page_number": null,
+          "chapter": "2교시 · 생물안전 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "BSL-3의 대표 공학적 관리는?",
+          "answer_text": "주변보다 음압, 안쪽 방향 공기 흐름",
+          "explanation_text": "BSL-3는 음압과 안쪽 방향 공기 흐름 등 봉쇄 설계가 대표적이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "공기를 복도로 배출"
+            },
+            {
+              "index": 2,
+              "text": "주변보다 음압, 안쪽 방향 공기 흐름"
+            },
+            {
+              "index": 3,
+              "text": "개방형 창문"
+            },
+            {
+              "index": 4,
+              "text": "보호구 없이 작업"
+            },
+            {
+              "index": 5,
+              "text": "실험실에서 복도로 흐름"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "주변보다 음압, 안쪽 방향 공기 흐름",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-041",
+          "key": "own-questions-041",
+          "number": 41,
+          "page_number": null,
+          "chapter": "2교시 · 품질제조 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "GMP의 목적은?",
+          "answer_text": "정해진 기준에 맞게 일관되게 제조·관리",
+          "explanation_text": "GMP는 의약품이 일관된 품질로 제조·시험·출하되도록 관리한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "시험 통과 시 기록 생략"
+            },
+            {
+              "index": 2,
+              "text": "정해진 기준에 맞게 일관되게 제조·관리"
+            },
+            {
+              "index": 3,
+              "text": "유효기간 동일화"
+            },
+            {
+              "index": 4,
+              "text": "출하 시험 생략"
+            },
+            {
+              "index": 5,
+              "text": "공급자 확인 금지"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "정해진 기준에 맞게 일관되게 제조·관리",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-042",
+          "key": "own-questions-042",
+          "number": 42,
+          "page_number": null,
+          "chapter": "2교시 · 품질시험법 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "분석법 밸리데이션의 목적은?",
+          "answer_text": "의도된 용도에 적합함을 입증",
+          "explanation_text": "밸리데이션은 분석법이 사용 목적에 적합함을 입증한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "의도된 용도에 적합함을 입증"
+            },
+            {
+              "index": 2,
+              "text": "검체 수 축소"
+            },
+            {
+              "index": 3,
+              "text": "동일 검량선 적용"
+            },
+            {
+              "index": 4,
+              "text": "장비 교정 대체"
+            },
+            {
+              "index": 5,
+              "text": "전처리 생략"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "의도된 용도에 적합함을 입증",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-043",
+          "key": "own-questions-043",
+          "number": 43,
+          "page_number": null,
+          "chapter": "2교시 · 제제제조 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "슬러깅 건식과립법 순서는?",
+          "answer_text": "분말 압축→큰 덩어리→분쇄·체과",
+          "explanation_text": "슬러깅은 분말을 압축한 뒤 분쇄·체과해 과립을 얻는다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "분말 압축→큰 덩어리→분쇄·체과"
+            },
+            {
+              "index": 2,
+              "text": "용매 용해→동결건조"
+            },
+            {
+              "index": 3,
+              "text": "용융→냉각"
+            },
+            {
+              "index": 4,
+              "text": "분무건조→재용해"
+            },
+            {
+              "index": 5,
+              "text": "코팅→분쇄"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "분말 압축→큰 덩어리→분쇄·체과",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-044",
+          "key": "own-questions-044",
+          "number": 44,
+          "page_number": null,
+          "chapter": "2교시 · 제제제조 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "Wurster 유동층 코팅의 특징은?",
+          "answer_text": "바닥 분무와 입자 순환",
+          "explanation_text": "Wurster는 바닥 분무형 유동층 코팅으로 펠릿에 막을 형성한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "바닥 분무와 입자 순환"
+            },
+            {
+              "index": 2,
+              "text": "회전 드럼 압축"
+            },
+            {
+              "index": 3,
+              "text": "액체 무건조 충전"
+            },
+            {
+              "index": 4,
+              "text": "필터 정제"
+            },
+            {
+              "index": 5,
+              "text": "진공 용융"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "바닥 분무와 입자 순환",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-045",
+          "key": "own-questions-045",
+          "number": 45,
+          "page_number": null,
+          "chapter": "2교시 · 제제첨가제 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "현탁제에서 벤토나이트를 쓰는 이유는?",
+          "answer_text": "수화·팽윤해 점도 증가",
+          "explanation_text": "벤토나이트는 팽윤하는 점토계 현탁화제·점도증가제로 쓰인다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "수화·팽윤해 점도 증가"
+            },
+            {
+              "index": 2,
+              "text": "공유결합 분해"
+            },
+            {
+              "index": 3,
+              "text": "pH 항상 7"
+            },
+            {
+              "index": 4,
+              "text": "용매 제거"
+            },
+            {
+              "index": 5,
+              "text": "약물 산화"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "수화·팽윤해 점도 증가",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-046",
+          "key": "own-questions-046",
+          "number": 46,
+          "page_number": null,
+          "chapter": "2교시 · 제제첨가제 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "필름코팅에서 TiO₂의 대표 기능은?",
+          "answer_text": "불투명화·백색 착색",
+          "explanation_text": "TiO₂는 의약품 코팅의 불투명화제·백색 안료로 쓰일 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "불투명화·백색 착색"
+            },
+            {
+              "index": 2,
+              "text": "감미"
+            },
+            {
+              "index": 3,
+              "text": "붕해 촉진만"
+            },
+            {
+              "index": 4,
+              "text": "보존"
+            },
+            {
+              "index": 5,
+              "text": "킬레이트"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "불투명화·백색 착색",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-047",
+          "key": "own-questions-047",
+          "number": 47,
+          "page_number": null,
+          "chapter": "2교시 · 제분·혼합 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "볼밀의 대표 분쇄 기전은?",
+          "answer_text": "충격과 마찰",
+          "explanation_text": "회전 용기 속 매체의 충돌과 마찰로 분쇄한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "충격과 마찰"
+            },
+            {
+              "index": 2,
+              "text": "전기영동"
+            },
+            {
+              "index": 3,
+              "text": "용매 추출"
+            },
+            {
+              "index": 4,
+              "text": "원심분리"
+            },
+            {
+              "index": 5,
+              "text": "확산만"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "충격과 마찰",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-048",
+          "key": "own-questions-048",
+          "number": 48,
+          "page_number": null,
+          "chapter": "2교시 · 고분자·제제 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "고분자에 가소제를 넣으면 일반적으로 Tg는?",
+          "answer_text": "낮아지는 경향",
+          "explanation_text": "가소제는 사슬 운동성을 높여 Tg를 낮추는 경향이 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "낮아지는 경향"
+            },
+            {
+              "index": 2,
+              "text": "항상 상승"
+            },
+            {
+              "index": 3,
+              "text": "변화 없음"
+            },
+            {
+              "index": 4,
+              "text": "무한히 상승"
+            },
+            {
+              "index": 5,
+              "text": "녹는점과 같아짐"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "낮아지는 경향",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-049",
+          "key": "own-questions-049",
+          "number": 49,
+          "page_number": null,
+          "chapter": "3교시 · 역학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "특정 시점에 전체 인구 중 현재 질병을 가진 사람의 비율은?",
+          "answer_text": "유병률",
+          "explanation_text": "유병률은 일정 시점 또는 기간에 존재하는 질병 사례를 인구로 나눈 지표다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "유병률"
+            },
+            {
+              "index": 2,
+              "text": "발생률"
+            },
+            {
+              "index": 3,
+              "text": "사망률"
+            },
+            {
+              "index": 4,
+              "text": "치명률"
+            },
+            {
+              "index": 5,
+              "text": "상대위험도"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "유병률",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-050",
+          "key": "own-questions-050",
+          "number": 50,
+          "page_number": null,
+          "chapter": "3교시 · 역학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "1년 동안 새로 발생한 사례를 시작 시점 위험집단으로 나눈 지표는?",
+          "answer_text": "누적발생률",
+          "explanation_text": "누적발생률은 관찰기간 동안 새로 생긴 사례를 위험집단으로 나눈다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "점유병률"
+            },
+            {
+              "index": 2,
+              "text": "누적발생률"
+            },
+            {
+              "index": 3,
+              "text": "치명률"
+            },
+            {
+              "index": 4,
+              "text": "오즈비"
+            },
+            {
+              "index": 5,
+              "text": "기여위험도"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "누적발생률",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-051",
+          "key": "own-questions-051",
+          "number": 51,
+          "page_number": null,
+          "chapter": "3교시 · 역학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "노출군 환자 30·비환자 70, 비노출군 환자 10·비환자 90일 때 오즈비는?",
+          "answer_text": "3.86",
+          "explanation_text": "OR=30×90/(70×10)≈3.86이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "0.26"
+            },
+            {
+              "index": 2,
+              "text": "0.75"
+            },
+            {
+              "index": 3,
+              "text": "1.00"
+            },
+            {
+              "index": 4,
+              "text": "3.86"
+            },
+            {
+              "index": 5,
+              "text": "7.00"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "3.86",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-052",
+          "key": "own-questions-052",
+          "number": 52,
+          "page_number": null,
+          "chapter": "3교시 · 역학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "노출군과 비노출군을 추적해 질병 발생을 비교하는 연구는?",
+          "answer_text": "코호트",
+          "explanation_text": "코호트 연구는 노출군과 비노출군을 추적해 신규 발생을 비교한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "환자-대조군"
+            },
+            {
+              "index": 2,
+              "text": "코호트"
+            },
+            {
+              "index": 3,
+              "text": "무작위 대조시험"
+            },
+            {
+              "index": 4,
+              "text": "생태학적 상관"
+            },
+            {
+              "index": 5,
+              "text": "체계적 문헌고찰"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "코호트",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-053",
+          "key": "own-questions-053",
+          "number": 53,
+          "page_number": null,
+          "chapter": "3교시 · 역학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "연구 시작 전에 대조군과 노출군의 연령·성별을 맞추는 방법은?",
+          "answer_text": "짝짓기",
+          "explanation_text": "짝짓기는 선택한 교란변수 분포를 두 군에서 맞추는 설계 방법이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "짝짓기"
+            },
+            {
+              "index": 2,
+              "text": "이중 눈가림"
+            },
+            {
+              "index": 3,
+              "text": "무작위배정"
+            },
+            {
+              "index": 4,
+              "text": "메타분석"
+            },
+            {
+              "index": 5,
+              "text": "교차시험"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "짝짓기",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-054",
+          "key": "own-questions-054",
+          "number": 54,
+          "page_number": null,
+          "chapter": "3교시 · 역학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "무작위배정의 주된 목적은?",
+          "answer_text": "교란요인이 군 간 균형을 이루도록 도움",
+          "explanation_text": "무작위배정은 교란요인을 평균적으로 균형화해 비교를 돕는다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "평가자가 군을 알게 함"
+            },
+            {
+              "index": 2,
+              "text": "교란요인이 군 간 균형을 이루도록 도움"
+            },
+            {
+              "index": 3,
+              "text": "대상자 수 자동 증가"
+            },
+            {
+              "index": 4,
+              "text": "탈락 방지"
+            },
+            {
+              "index": 5,
+              "text": "측정오차 제거"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "교란요인이 군 간 균형을 이루도록 도움",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-055",
+          "key": "own-questions-055",
+          "number": 55,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "임신 초기 구역·구토의 일반적 초기 약물 선택은?",
+          "answer_text": "피리독신 또는 doxylamine 병용",
+          "explanation_text": "피리독신 단독 또는 doxylamine 병용은 임신 구역·구토의 초기 선택으로 권고된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "피리독신 또는 doxylamine 병용"
+            },
+            {
+              "index": 2,
+              "text": "메토트렉세이트"
+            },
+            {
+              "index": 3,
+              "text": "리팜핀"
+            },
+            {
+              "index": 4,
+              "text": "이소트레티노인"
+            },
+            {
+              "index": 5,
+              "text": "발프로산"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "피리독신 또는 doxylamine 병용",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-056",
+          "key": "own-questions-056",
+          "number": 56,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "정맥 alteplase 투여 전 일반적인 목표 혈압은?",
+          "answer_text": "<185/110",
+          "explanation_text": "정맥 혈전용해 전 목표는 수축기 185 및 이완기 110 mmHg 미만이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "<220/120"
+            },
+            {
+              "index": 2,
+              "text": "<185/110"
+            },
+            {
+              "index": 3,
+              "text": "<160/90"
+            },
+            {
+              "index": 4,
+              "text": "<140/80"
+            },
+            {
+              "index": 5,
+              "text": "기준 없음"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "<185/110",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-057",
+          "key": "own-questions-057",
+          "number": 57,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "세로토닌 독성에서 지지요법 뒤에도 증상이 지속될 때 고려할 수 있는 약물은?",
+          "answer_text": "Cyproheptadine",
+          "explanation_text": "Cyproheptadine은 지속·불응 증례에서 고려될 수 있으나 지지요법이 우선이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Cyproheptadine"
+            },
+            {
+              "index": 2,
+              "text": "Flumazenil"
+            },
+            {
+              "index": 3,
+              "text": "Protamine"
+            },
+            {
+              "index": 4,
+              "text": "Naloxone"
+            },
+            {
+              "index": 5,
+              "text": "Fomepizole"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Cyproheptadine",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-058",
+          "key": "own-questions-058",
+          "number": 58,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Romosozumab 치료 기간은?",
+          "answer_text": "월 1회 총 12회 후 항흡수 치료 고려",
+          "explanation_text": "제품 라벨은 월 1회 총 12회로 사용 기간을 제한하고 이후 항흡수 치료를 고려한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "매일 5년"
+            },
+            {
+              "index": 2,
+              "text": "월 1회 총 12회 후 항흡수 치료 고려"
+            },
+            {
+              "index": 3,
+              "text": "무기한"
+            },
+            {
+              "index": 4,
+              "text": "1회 투여"
+            },
+            {
+              "index": 5,
+              "text": "매주"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "월 1회 총 12회 후 항흡수 치료 고려",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-059",
+          "key": "own-questions-059",
+          "number": 59,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "급성 통풍 발작의 일반적인 1차 항염증 치료는?",
+          "answer_text": "Colchicine, NSAID 또는 glucocorticoid",
+          "explanation_text": "ACR 지침은 환자 상황에 따라 colchicine, NSAID, glucocorticoid를 1차 치료로 권고한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Colchicine, NSAID 또는 glucocorticoid"
+            },
+            {
+              "index": 2,
+              "text": "Allopurinol만"
+            },
+            {
+              "index": 3,
+              "text": "Febuxostat만"
+            },
+            {
+              "index": 4,
+              "text": "항생제"
+            },
+            {
+              "index": 5,
+              "text": "Romosozumab"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Colchicine, NSAID 또는 glucocorticoid",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-060",
+          "key": "own-questions-060",
+          "number": 60,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Allopurinol과 febuxostat의 공통 기전은?",
+          "answer_text": "Xanthine oxidase 억제",
+          "explanation_text": "두 약물은 xanthine oxidase 억제제로 요산 생성을 줄인다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Xanthine oxidase 억제"
+            },
+            {
+              "index": 2,
+              "text": "요산 재흡수 촉진"
+            },
+            {
+              "index": 3,
+              "text": "요산 결합"
+            },
+            {
+              "index": 4,
+              "text": "COX 억제"
+            },
+            {
+              "index": 5,
+              "text": "수송체 억제"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Xanthine oxidase 억제",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-061",
+          "key": "own-questions-061",
+          "number": 61,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "성인 즉방형 tramadol의 일반적인 최대 일일 용량은?",
+          "answer_text": "400 mg",
+          "explanation_text": "일반 성인 즉방형 라벨상 최대는 400 mg/day다. 고령·중증 장기 기능저하에는 낮은 한도가 적용될 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "100 mg"
+            },
+            {
+              "index": 2,
+              "text": "200 mg"
+            },
+            {
+              "index": 3,
+              "text": "300 mg"
+            },
+            {
+              "index": 4,
+              "text": "400 mg"
+            },
+            {
+              "index": 5,
+              "text": "800 mg"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "400 mg",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-062",
+          "key": "own-questions-062",
+          "number": 62,
+          "page_number": null,
+          "chapter": "3교시 · 감염·예방 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "쯔쯔가무시병의 원인체는?",
+          "answer_text": "Orientia tsutsugamushi",
+          "explanation_text": "쯔쯔가무시병은 Orientia tsutsugamushi가 원인이며 털진드기 유충에 물려 전파된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Orientia tsutsugamushi"
+            },
+            {
+              "index": 2,
+              "text": "Borrelia burgdorferi"
+            },
+            {
+              "index": 3,
+              "text": "Brucella melitensis"
+            },
+            {
+              "index": 4,
+              "text": "일본뇌염바이러스"
+            },
+            {
+              "index": 5,
+              "text": "Rickettsia prowazekii"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Orientia tsutsugamushi",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-063",
+          "key": "own-questions-063",
+          "number": 63,
+          "page_number": null,
+          "chapter": "3교시 · 생물의약품 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Pegfilgrastim의 특징은?",
+          "answer_text": "PEGylated 장시간형 G-CSF",
+          "explanation_text": "Pegfilgrastim은 PEG가 결합된 filgrastim으로 약물 제거를 늦춘다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "PEGylated 장시간형 G-CSF"
+            },
+            {
+              "index": 2,
+              "text": "리포좀 IL-6"
+            },
+            {
+              "index": 3,
+              "text": "항체 결합 인슐린"
+            },
+            {
+              "index": 4,
+              "text": "비PEG화 항생제"
+            },
+            {
+              "index": 5,
+              "text": "mTOR 억제제"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "PEGylated 장시간형 G-CSF",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-064",
+          "key": "own-questions-064",
+          "number": 64,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Rifampin이 복합 경구피임약 효과를 낮출 수 있는 이유는?",
+          "answer_text": "효소 유도로 호르몬 농도 저하",
+          "explanation_text": "Rifampin은 효소 유도 약물이며 복합 호르몬 피임약의 효과를 낮출 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "효소 유도로 호르몬 농도 저하"
+            },
+            {
+              "index": 2,
+              "text": "위산 증가"
+            },
+            {
+              "index": 3,
+              "text": "칼슘 킬레이트"
+            },
+            {
+              "index": 4,
+              "text": "신장 침전"
+            },
+            {
+              "index": 5,
+              "text": "장내 세균 제거"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "효소 유도로 호르몬 농도 저하",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-065",
+          "key": "own-questions-065",
+          "number": 65,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "요오드 조영제와 metformin 병용 시 특히 중단·재평가가 필요한 상황은?",
+          "answer_text": "eGFR 30–60 등 위험 조건",
+          "explanation_text": "일부 조영제 라벨은 위험 조건에서 중단과 48시간 후 신기능 재평가를 안내한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "eGFR 30–60 등 위험 조건"
+            },
+            {
+              "index": 2,
+              "text": "eGFR 100 이상"
+            },
+            {
+              "index": 3,
+              "text": "초음파 검사"
+            },
+            {
+              "index": 4,
+              "text": "수분 섭취"
+            },
+            {
+              "index": 5,
+              "text": "정상 혈당"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "eGFR 30–60 등 위험 조건",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-066",
+          "key": "own-questions-066",
+          "number": 66,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "미분획 헤파린을 역전하는 약물은?",
+          "answer_text": "Protamine sulfate",
+          "explanation_text": "Protamine sulfate는 미분획 헤파린을 중화한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Protamine sulfate"
+            },
+            {
+              "index": 2,
+              "text": "Vitamin K"
+            },
+            {
+              "index": 3,
+              "text": "Idarucizumab"
+            },
+            {
+              "index": 4,
+              "text": "Andexanet alfa"
+            },
+            {
+              "index": 5,
+              "text": "Tranexamic acid"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Protamine sulfate",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-067",
+          "key": "own-questions-067",
+          "number": 67,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Benzodiazepine 작용과 길항제를 바르게 연결한 것은?",
+          "answer_text": "GABA-A 양성 조절 — flumazenil",
+          "explanation_text": "Benzodiazepine은 GABA-A를 양성 조절하고 flumazenil은 해당 결합 부위 길항제다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "GABA-A 양성 조절 — flumazenil"
+            },
+            {
+              "index": 2,
+              "text": "NMDA 차단 — naloxone"
+            },
+            {
+              "index": 3,
+              "text": "GABA-B 작용 — protamine"
+            },
+            {
+              "index": 4,
+              "text": "D2 작용 — fomepizole"
+            },
+            {
+              "index": 5,
+              "text": "5-HT3 차단 — vitamin K"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "GABA-A 양성 조절 — flumazenil",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-068",
+          "key": "own-questions-068",
+          "number": 68,
+          "page_number": null,
+          "chapter": "3교시 · 독성학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Ethylene glycol 중독에서 독성 대사산물 생성을 줄이는 해독제는?",
+          "answer_text": "Fomepizole",
+          "explanation_text": "Fomepizole은 alcohol dehydrogenase를 억제한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Fomepizole"
+            },
+            {
+              "index": 2,
+              "text": "Cyproheptadine"
+            },
+            {
+              "index": 3,
+              "text": "Flumazenil"
+            },
+            {
+              "index": 4,
+              "text": "Atropine"
+            },
+            {
+              "index": 5,
+              "text": "Protamine"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Fomepizole",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-069",
+          "key": "own-questions-069",
+          "number": 69,
+          "page_number": null,
+          "chapter": "3교시 · 생물의약품 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Tocilizumab의 표적은?",
+          "answer_text": "IL-6 수용체",
+          "explanation_text": "Tocilizumab은 IL-6 수용체를 표적으로 한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "IL-6 수용체"
+            },
+            {
+              "index": 2,
+              "text": "IL-12/23 p40"
+            },
+            {
+              "index": 3,
+              "text": "TNF-α"
+            },
+            {
+              "index": 4,
+              "text": "CD20"
+            },
+            {
+              "index": 5,
+              "text": "JAK1"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "IL-6 수용체",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-070",
+          "key": "own-questions-070",
+          "number": 70,
+          "page_number": null,
+          "chapter": "3교시 · 항암약리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Everolimus의 대표 표적은?",
+          "answer_text": "mTOR",
+          "explanation_text": "Everolimus는 mTOR 억제제이며 tacrolimus는 calcineurin 억제제다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "mTOR"
+            },
+            {
+              "index": 2,
+              "text": "Calcineurin"
+            },
+            {
+              "index": 3,
+              "text": "EGFR"
+            },
+            {
+              "index": 4,
+              "text": "BCR-ABL"
+            },
+            {
+              "index": 5,
+              "text": "Aromatase"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "mTOR",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-071",
+          "key": "own-questions-071",
+          "number": 71,
+          "page_number": null,
+          "chapter": "3교시 · 항암약리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "EGFR exon 19 결손 또는 L858R 변이 폐암의 표적 약물은?",
+          "answer_text": "Osimertinib",
+          "explanation_text": "Osimertinib은 EGFR 변이 표적 티로신키나아제 억제제다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Osimertinib"
+            },
+            {
+              "index": 2,
+              "text": "Imatinib"
+            },
+            {
+              "index": 3,
+              "text": "Trastuzumab"
+            },
+            {
+              "index": 4,
+              "text": "Rituximab"
+            },
+            {
+              "index": 5,
+              "text": "Everolimus"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Osimertinib",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-072",
+          "key": "own-questions-072",
+          "number": 72,
+          "page_number": null,
+          "chapter": "3교시 · 임상약료 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "갈색세포종에서 β차단제보다 먼저 준비하는 치료는?",
+          "answer_text": "α차단",
+          "explanation_text": "먼저 α차단을 시행한 뒤 필요하면 β차단을 추가해 unopposed α 작용을 피한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "α차단"
+            },
+            {
+              "index": 2,
+              "text": "인슐린"
+            },
+            {
+              "index": 3,
+              "text": "갑상샘 호르몬"
+            },
+            {
+              "index": 4,
+              "text": "칼슘 보충"
+            },
+            {
+              "index": 5,
+              "text": "항콜린제"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "α차단",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-073",
+          "key": "own-questions-073",
+          "number": 73,
+          "page_number": null,
+          "chapter": "3교시 · 신장약리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "Finerenone 투여 중 특히 모니터링할 전해질은?",
+          "answer_text": "혈청 칼륨",
+          "explanation_text": "Finerenone은 고칼륨혈증 위험이 있어 혈청 칼륨을 모니터링한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "혈청 칼륨"
+            },
+            {
+              "index": 2,
+              "text": "염소"
+            },
+            {
+              "index": 3,
+              "text": "요오드"
+            },
+            {
+              "index": 4,
+              "text": "인슐린"
+            },
+            {
+              "index": 5,
+              "text": "리튬"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "혈청 칼륨",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-074",
+          "key": "own-questions-074",
+          "number": 74,
+          "page_number": null,
+          "chapter": "3교시 · 유전대사 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "제1형 티로신혈증의 원인 효소 결핍은?",
+          "answer_text": "Fumarylacetoacetate hydrolase",
+          "explanation_text": "제1형 티로신혈증은 fumarylacetoacetate hydrolase 결핍으로 발생한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Fumarylacetoacetate hydrolase"
+            },
+            {
+              "index": 2,
+              "text": "Tyrosine aminotransferase"
+            },
+            {
+              "index": 3,
+              "text": "Phenylalanine hydroxylase"
+            },
+            {
+              "index": 4,
+              "text": "Homogentisate oxidase"
+            },
+            {
+              "index": 5,
+              "text": "BC ketoacid dehydrogenase"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Fumarylacetoacetate hydrolase",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-075",
+          "key": "own-questions-075",
+          "number": 75,
+          "page_number": null,
+          "chapter": "3교시 · 항바이러스약 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "약물 계열을 바르게 연결한 것은?",
+          "answer_text": "Abacavir—NRTI",
+          "explanation_text": "Abacavir는 NRTI, raltegravir·dolutegravir는 integrase 억제제, darunavir는 protease 억제제다. Entecavir는 주로 HBV에 사용된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Abacavir—NRTI"
+            },
+            {
+              "index": 2,
+              "text": "Entecavir—HIV integrase 억제제"
+            },
+            {
+              "index": 3,
+              "text": "Raltegravir—protease 억제제"
+            },
+            {
+              "index": 4,
+              "text": "Darunavir—NRTI"
+            },
+            {
+              "index": 5,
+              "text": "Dolutegravir—뉴라미니다아제 억제제"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Abacavir—NRTI",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-076",
+          "key": "own-questions-076",
+          "number": 76,
+          "page_number": null,
+          "chapter": "3교시 · 독성·식품화학 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "전분 식품을 고온 조리할 때 생성될 수 있는 물질은?",
+          "answer_text": "Acrylamide",
+          "explanation_text": "Acrylamide는 고온 조리 때 asparagine과 환원당이 관여하는 Maillard 관련 경로로 생성될 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Acrylamide"
+            },
+            {
+              "index": 2,
+              "text": "Vinyl chloride"
+            },
+            {
+              "index": 3,
+              "text": "Ptaquiloside"
+            },
+            {
+              "index": 4,
+              "text": "Cycasin"
+            },
+            {
+              "index": 5,
+              "text": "Dimethylmercury"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Acrylamide",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-077",
+          "key": "own-questions-077",
+          "number": 77,
+          "page_number": null,
+          "chapter": "3교시 · 독성·생약 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "고사리류와 관련된 천연 독성 성분은?",
+          "answer_text": "Ptaquiloside",
+          "explanation_text": "Ptaquiloside는 고사리류와 관련되고 cycasin은 소철류 씨앗과 연관된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Ptaquiloside"
+            },
+            {
+              "index": 2,
+              "text": "Cycasin"
+            },
+            {
+              "index": 3,
+              "text": "Saxitoxin"
+            },
+            {
+              "index": 4,
+              "text": "Okadaic acid"
+            },
+            {
+              "index": 5,
+              "text": "Domoic acid"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Ptaquiloside",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-078",
+          "key": "own-questions-078",
+          "number": 78,
+          "page_number": null,
+          "chapter": "3교시 · 보건경제 · 개념 보완",
+          "question_kind": "multiple_choice",
+          "stem": "행위별수가제의 구조적 특징은?",
+          "answer_text": "서비스 건별 보상으로 서비스량 증가 유인이 생길 수 있다",
+          "explanation_text": "행위별수가제는 서비스 건별 보상 구조라 서비스량 증가 유인이 생길 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "서비스 건별 보상으로 서비스량 증가 유인이 생길 수 있다"
+            },
+            {
+              "index": 2,
+              "text": "가입자 정액 지급"
+            },
+            {
+              "index": 3,
+              "text": "전체 예산 사전 고정"
+            },
+            {
+              "index": 4,
+              "text": "질병별 정액 입원 보상"
+            },
+            {
+              "index": 5,
+              "text": "성과 무관 보험료 지급"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "서비스 건별 보상으로 서비스량 증가 유인이 생길 수 있다",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-079",
+          "key": "own-questions-079",
+          "number": 79,
+          "page_number": null,
+          "chapter": "3교시 · 약리학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "저용량 aspirin의 항혈소판 기전은?",
+          "answer_text": "COX-1 비가역적 아세틸화로 thromboxane A₂ 감소",
+          "explanation_text": "Aspirin은 혈소판 COX를 비가역적으로 아세틸화해 thromboxane A₂ 생성을 낮춘다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "COX-1 비가역적 아세틸화로 thromboxane A₂ 감소"
+            },
+            {
+              "index": 2,
+              "text": "P2Y12 활성화"
+            },
+            {
+              "index": 3,
+              "text": "비타민 K 재생 억제"
+            },
+            {
+              "index": 4,
+              "text": "트롬빈 중화"
+            },
+            {
+              "index": 5,
+              "text": "GPIIb/IIIa 활성화"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "COX-1 비가역적 아세틸화로 thromboxane A₂ 감소",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-080",
+          "key": "own-questions-080",
+          "number": 80,
+          "page_number": null,
+          "chapter": "3교시 · 독성학 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "납 노출로 heme 합성이 억제될 때 대표 저해 효소는?",
+          "answer_text": "ALA dehydratase와 ferrochelatase",
+          "explanation_text": "납은 ALA dehydratase와 ferrochelatase를 억제해 heme 생성을 감소시킬 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "ALA dehydratase와 ferrochelatase"
+            },
+            {
+              "index": 2,
+              "text": "Tyrosinase와 catalase"
+            },
+            {
+              "index": 3,
+              "text": "Hexokinase와 PFK-1"
+            },
+            {
+              "index": 4,
+              "text": "DNA ligase와 primase"
+            },
+            {
+              "index": 5,
+              "text": "AChE와 MAO-B"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "ALA dehydratase와 ferrochelatase",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own-081",
+          "key": "own-questions-081",
+          "number": 81,
+          "page_number": null,
+          "chapter": "3교시 · 영양·생리 · 기억 기반",
+          "question_kind": "multiple_choice",
+          "stem": "황반에 축적되는 황색 xanthophyll 색소는?",
+          "answer_text": "Lutein",
+          "explanation_text": "Lutein은 황반 색소를 이루는 xanthophyll 계열이다. 보충제 효과를 모든 질환 예방으로 일반화하면 안 된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Lutein"
+            },
+            {
+              "index": 2,
+              "text": "Glucosamine"
+            },
+            {
+              "index": 3,
+              "text": "Gamma-linolenic acid"
+            },
+            {
+              "index": 4,
+              "text": "Soy protein"
+            },
+            {
+              "index": 5,
+              "text": "Chondroitin sulfate"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Lutein",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        }
+      ]
+    }
+  ]
+}
