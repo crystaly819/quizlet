@@ -615,7 +615,7 @@ if (studyRoot) {
       return response.json();
     })
     .then(async (data) => {
-      const ownResponse = await fetch(resolveSiteAsset("data/own-questions.json?v=20261205-own1"));
+      const ownResponse = await fetch(resolveSiteAsset("data/own-questions.json?v=20261205-own2"), { cache: "no-store" });
       if (!ownResponse.ok) throw new Error("자체문제 데이터를 불러오지 못했습니다.");
       const ownData = await ownResponse.json();
       data.decks.push(...ownData.decks);
@@ -651,3 +651,4 @@ if (studyRoot) {
       setEmptyState(error.message);
     });
 }
+
