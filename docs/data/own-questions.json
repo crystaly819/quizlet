@@ -3339,6 +3339,2514 @@
           "answer_image_box": null
         }
       ]
+    },
+    {
+      "id": "deck-own-questions-2",
+      "slug": "own-questions-2",
+      "title": "자체문제 덱 2",
+      "is_original": true,
+      "page_count": null,
+      "question_count": 60,
+      "approved_count": 60,
+      "description": "계산·자료해석·사례·보기조합을 포함한 추가 자체문제. 약무행정 12문항.",
+      "questions": [
+        {
+          "id": "own2-1",
+          "key": "own-questions-2-001",
+          "number": 1,
+          "page_number": null,
+          "chapter": "물리약학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "300 K에서 ΔH=−10 kJ/mol, ΔS=+50 J/(mol·K)이다. ΔG는?",
+          "answer_text": "−25 kJ/mol",
+          "explanation_text": "ΔG=ΔH−TΔS=−10−300×0.050=−25 kJ/mol. 엔트로피 단위를 kJ로 통일한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "−25 kJ/mol"
+            },
+            {
+              "index": 2,
+              "text": "−10 kJ/mol"
+            },
+            {
+              "index": 3,
+              "text": "+5 kJ/mol"
+            },
+            {
+              "index": 4,
+              "text": "+15 kJ/mol"
+            },
+            {
+              "index": 5,
+              "text": "+25 kJ/mol"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "−25 kJ/mol",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-2",
+          "key": "own-questions-2-002",
+          "number": 2,
+          "page_number": null,
+          "chapter": "물리약학 · 조건판단형",
+          "question_kind": "multiple_choice",
+          "stem": "이상기체가 가역적으로 등온 팽창했다. ΔU와 ΔS의 부호는?",
+          "answer_text": "ΔU=0, ΔS>0",
+          "explanation_text": "이상기체 내부에너지는 온도에만 의존해 ΔU=0이다. ΔS=nR ln(V₂/V₁)이므로 팽창하면 양수다. 부피·온도 조건이 없는 회상 단서만으로 수치를 정할 수는 없다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "ΔU<0, ΔS>0"
+            },
+            {
+              "index": 2,
+              "text": "ΔU=0, ΔS>0"
+            },
+            {
+              "index": 3,
+              "text": "ΔU=0, ΔS=0"
+            },
+            {
+              "index": 4,
+              "text": "ΔU>0, ΔS=0"
+            },
+            {
+              "index": 5,
+              "text": "ΔU>0, ΔS<0"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "ΔU=0, ΔS>0",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-3",
+          "key": "own-questions-2-003",
+          "number": 3,
+          "page_number": null,
+          "chapter": "물리약학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "정압 몰열용량 25 J/(mol·K)인 물질 2 mol을 10 K 가열했다. 상변화가 없고 열용량이 일정하면 필요한 열량은?",
+          "answer_text": "500 J",
+          "explanation_text": "qₚ=nCₚΔT=2×25×10=500 J. 몰열용량과 전체 열용량을 구분한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "125 J"
+            },
+            {
+              "index": 2,
+              "text": "250 J"
+            },
+            {
+              "index": 3,
+              "text": "500 J"
+            },
+            {
+              "index": 4,
+              "text": "5,000 J"
+            },
+            {
+              "index": 5,
+              "text": "50 J"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "500 J",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-4",
+          "key": "own-questions-2-004",
+          "number": 4,
+          "page_number": null,
+          "chapter": "반응속도 · 자료해석형",
+          "question_kind": "multiple_choice",
+          "stem": "A 농도를 2배로 하면 초기속도가 4배, B 농도를 2배로 해도 초기속도는 불변이다. 속도식은?",
+          "answer_text": "v=k[A]²",
+          "explanation_text": "A는 2차, B는 0차이므로 v=k[A]²다. 실험적 반응차수를 화학양론계수만 보고 정하면 안 된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "v=k[A]"
+            },
+            {
+              "index": 2,
+              "text": "v=k[B]²"
+            },
+            {
+              "index": 3,
+              "text": "v=k[A]²[B]"
+            },
+            {
+              "index": 4,
+              "text": "v=k[A]²"
+            },
+            {
+              "index": 5,
+              "text": "v=k[A][B]"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "v=k[A]²",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-5",
+          "key": "own-questions-2-005",
+          "number": 5,
+          "page_number": null,
+          "chapter": "반응속도 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "일차 분해 약물의 반감기는 2시간이다. 처음 80 mg 중 6시간 후 남는 양은?",
+          "answer_text": "10 mg",
+          "explanation_text": "반감기 3회이므로 80×(1/2)³=10 mg. 추가 투여와 생성은 없다고 가정한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "20 mg"
+            },
+            {
+              "index": 2,
+              "text": "30 mg"
+            },
+            {
+              "index": 3,
+              "text": "40 mg"
+            },
+            {
+              "index": 4,
+              "text": "60 mg"
+            },
+            {
+              "index": 5,
+              "text": "10 mg"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "10 mg",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-6",
+          "key": "own-questions-2-006",
+          "number": 6,
+          "page_number": null,
+          "chapter": "분석학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "pKa=4.0인 약산 완충액에서 [A⁻]/[HA]=10이다. pH는?",
+          "answer_text": "5.0",
+          "explanation_text": "Henderson–Hasselbalch 식으로 pH=4+log10=5.0. 완충액의 농도비를 사용한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "5.0"
+            },
+            {
+              "index": 2,
+              "text": "6.0"
+            },
+            {
+              "index": 3,
+              "text": "7.0"
+            },
+            {
+              "index": 4,
+              "text": "3.0"
+            },
+            {
+              "index": 5,
+              "text": "4.0"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "5.0",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-7",
+          "key": "own-questions-2-007",
+          "number": 7,
+          "page_number": null,
+          "chapter": "분석학 · 조건판단형",
+          "question_kind": "multiple_choice",
+          "stem": "약산성 약물의 pKa=5, 용액 pH=3이다. 이온화 상태의 설명은?",
+          "answer_text": "비이온형 우세",
+          "explanation_text": "[A⁻]/[HA]=10⁻²이므로 비이온형 HA가 우세하다. 실제 흡수량은 용해도·표면적·수송체 등에도 좌우된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "전부 이온형"
+            },
+            {
+              "index": 2,
+              "text": "비이온형 우세"
+            },
+            {
+              "index": 3,
+              "text": "두 형태가 동일"
+            },
+            {
+              "index": 4,
+              "text": "낮은 pH에서 이온형 증가"
+            },
+            {
+              "index": 5,
+              "text": "수송체만으로 분율 결정"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "비이온형 우세",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-8",
+          "key": "own-questions-2-008",
+          "number": 8,
+          "page_number": null,
+          "chapter": "분석학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "0.100 M NaOH 20.0 mL가 1가 산의 당량점에 소모되었다. 산의 양은?",
+          "answer_text": "2.0 mmol",
+          "explanation_text": "반응비 1:1에서 산의 양은 0.100 mol/L×0.0200 L=0.00200 mol=2.00 mmol이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "0.50 mmol"
+            },
+            {
+              "index": 2,
+              "text": "1.0 mmol"
+            },
+            {
+              "index": 3,
+              "text": "2.0 mmol"
+            },
+            {
+              "index": 4,
+              "text": "20 mmol"
+            },
+            {
+              "index": 5,
+              "text": "0.20 mmol"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "2.0 mmol",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-9",
+          "key": "own-questions-2-009",
+          "number": 9,
+          "page_number": null,
+          "chapter": "분석학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "ε=2.0×10⁴ L/(mol·cm), 광로 1.0 cm, 흡광도 0.40이면 농도는?",
+          "answer_text": "2.0×10⁻⁵ M",
+          "explanation_text": "A=εlc에서 c=0.40/(2.0×10⁴×1.0)=2.0×10⁻⁵ M이다. 희석한 시료면 원액 농도에 희석배수를 보정한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "8.0×10⁻⁵ M"
+            },
+            {
+              "index": 2,
+              "text": "2.0×10⁻³ M"
+            },
+            {
+              "index": 3,
+              "text": "2.0×10⁻⁴ M"
+            },
+            {
+              "index": 4,
+              "text": "2.0×10⁻⁵ M"
+            },
+            {
+              "index": 5,
+              "text": "5.0×10⁻⁵ M"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "2.0×10⁻⁵ M",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-10",
+          "key": "own-questions-2-010",
+          "number": 10,
+          "page_number": null,
+          "chapter": "분석학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "TLC에서 용매전선 8.0 cm, 성분 A 2.0 cm 이동했다. Rf는?",
+          "answer_text": "0.25",
+          "explanation_text": "같은 원점에서 측정한 성분 거리/용매전선 거리=2/8=0.25다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "0.10"
+            },
+            {
+              "index": 2,
+              "text": "0.20"
+            },
+            {
+              "index": 3,
+              "text": "0.40"
+            },
+            {
+              "index": 4,
+              "text": "0.50"
+            },
+            {
+              "index": 5,
+              "text": "0.25"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "0.25",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-11",
+          "key": "own-questions-2-011",
+          "number": 11,
+          "page_number": null,
+          "chapter": "분석학 · 자료해석형",
+          "question_kind": "multiple_choice",
+          "stem": "역상 HPLC의 C18 고정상에서 비슷한 크기의 중성 화합물 중 일반적으로 더 오래 머무는 것은?",
+          "answer_text": "소수성이 큰 화합물",
+          "explanation_text": "역상에서는 소수성 물질이 C18과 더 상호작용해 머무름이 길어지는 경향이 있다. 이온화와 이동상 조성에 따라 달라질 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "소수성이 큰 화합물"
+            },
+            {
+              "index": 2,
+              "text": "극성이 가장 큰 화합물"
+            },
+            {
+              "index": 3,
+              "text": "물에만 녹는 이온"
+            },
+            {
+              "index": 4,
+              "text": "분자량이 작은 물질로 항상 결정"
+            },
+            {
+              "index": 5,
+              "text": "흡광도가 큰 물질"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "소수성이 큰 화합물",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-12",
+          "key": "own-questions-2-012",
+          "number": 12,
+          "page_number": null,
+          "chapter": "분석학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "M(OH)₂의 Ksp=10⁻¹⁶, 침전 직전 자유 [M²⁺]=10⁻² M이다. 착물은 무시한다. 25°C에서 침전이 시작되는 pH는?",
+          "answer_text": "7",
+          "explanation_text": "Ksp=[M²⁺][OH⁻]²에서 [OH⁻]=10⁻⁷ M이므로 pOH=7, pH=7이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "8"
+            },
+            {
+              "index": 2,
+              "text": "7"
+            },
+            {
+              "index": 3,
+              "text": "9"
+            },
+            {
+              "index": 4,
+              "text": "5"
+            },
+            {
+              "index": 5,
+              "text": "6"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "7",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-13",
+          "key": "own-questions-2-013",
+          "number": 13,
+          "page_number": null,
+          "chapter": "약물동태학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "100 mg 정맥 급속투여 직후 농도 C₀=5 mg/L다. 단일구획 모델에서 Vd는?",
+          "answer_text": "20 L",
+          "explanation_text": "Vd=Dose/C₀=100/5=20 L다. 겉보기 분포용적은 해부학적 용적과 다를 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "500 L"
+            },
+            {
+              "index": 2,
+              "text": "5 L"
+            },
+            {
+              "index": 3,
+              "text": "20 L"
+            },
+            {
+              "index": 4,
+              "text": "50 L"
+            },
+            {
+              "index": 5,
+              "text": "100 L"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "20 L",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-14",
+          "key": "own-questions-2-014",
+          "number": 14,
+          "page_number": null,
+          "chapter": "약물동태학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "선형 동태 약물의 CL=4 L/h, 목표 Css=3 mg/L다. 정맥 지속주입속도는?",
+          "answer_text": "12 mg/h",
+          "explanation_text": "정상상태 R₀=CL×Css=4×3=12 mg/h. 정맥 투여라 생체이용률은 1이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "1.3 mg/h"
+            },
+            {
+              "index": 2,
+              "text": "7 mg/h"
+            },
+            {
+              "index": 3,
+              "text": "24 mg/h"
+            },
+            {
+              "index": 4,
+              "text": "12 mg/h"
+            },
+            {
+              "index": 5,
+              "text": "0.75 mg/h"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "12 mg/h",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-15",
+          "key": "own-questions-2-015",
+          "number": 15,
+          "page_number": null,
+          "chapter": "약물동태학 · 그래프해석형",
+          "question_kind": "multiple_choice",
+          "stem": "2구획 모델 C(t)=Ae^(−αt)+Be^(−βt), α>β다. 충분히 늦은 ln C–t 직선의 기울기는?",
+          "answer_text": "−β",
+          "explanation_text": "늦은 시점에는 빠른 α항이 작아져 β항이 말단부를 지배한다. 자연로그 기울기는 −β, 상용로그면 −β/2.303이다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "B"
+            },
+            {
+              "index": 2,
+              "text": "α−β"
+            },
+            {
+              "index": 3,
+              "text": "−α"
+            },
+            {
+              "index": 4,
+              "text": "A"
+            },
+            {
+              "index": 5,
+              "text": "−β"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "−β",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-16",
+          "key": "own-questions-2-016",
+          "number": 16,
+          "page_number": null,
+          "chapter": "제제학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "Stokes 식이 적용되는 희석 현탁액에서 입자 반지름만 2배다. 침강속도는?",
+          "answer_text": "4배",
+          "explanation_text": "v=2r²(ρp−ρm)g/(9η)로 r²에 비례한다. 입자 상호작용이 큰 농후 현탁계에는 단순 적용하기 어렵다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "4배"
+            },
+            {
+              "index": 2,
+              "text": "2배"
+            },
+            {
+              "index": 3,
+              "text": "1/2배"
+            },
+            {
+              "index": 4,
+              "text": "1/4배"
+            },
+            {
+              "index": 5,
+              "text": "불변"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "4배",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-17",
+          "key": "own-questions-2-017",
+          "number": 17,
+          "page_number": null,
+          "chapter": "제제학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "구형 입자의 총질량과 밀도는 일정하다. 지름을 절반으로 줄이면 비표면적은?",
+          "answer_text": "2배",
+          "explanation_text": "질량당 표면적은 6/(ρd)로 지름에 반비례한다. 미분화에 따른 용출 개선과 연결해 이해한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "불변"
+            },
+            {
+              "index": 2,
+              "text": "2배"
+            },
+            {
+              "index": 3,
+              "text": "8배"
+            },
+            {
+              "index": 4,
+              "text": "절반"
+            },
+            {
+              "index": 5,
+              "text": "4배"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "2배",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-18",
+          "key": "own-questions-2-018",
+          "number": 18,
+          "page_number": null,
+          "chapter": "제제학 · 사례형",
+          "question_kind": "multiple_choice",
+          "stem": "수분과 열에 불안정하지만 압축성이 충분한 분말을 과립화한다. 적합한 방법은?",
+          "answer_text": "건식과립",
+          "explanation_text": "건식과립은 결합액과 건조 열을 사용하지 않아 수분·열 민감성 원료에 적합할 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "증기 과립화"
+            },
+            {
+              "index": 2,
+              "text": "습식과립"
+            },
+            {
+              "index": 3,
+              "text": "건식과립"
+            },
+            {
+              "index": 4,
+              "text": "수중 가열농축"
+            },
+            {
+              "index": 5,
+              "text": "고온 용융과립"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "건식과립",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-19",
+          "key": "own-questions-2-019",
+          "number": 19,
+          "page_number": null,
+          "chapter": "제제학 · 공정형",
+          "question_kind": "multiple_choice",
+          "stem": "동결건조의 1차 건조에서 얼음이 제거되는 주된 현상은?",
+          "answer_text": "승화",
+          "explanation_text": "1차 건조에서는 감압하에서 얼음이 승화한다. 2차 건조는 주로 잔류수의 탈착에 관련된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "응축"
+            },
+            {
+              "index": 2,
+              "text": "기화 뒤 재액화"
+            },
+            {
+              "index": 3,
+              "text": "용해"
+            },
+            {
+              "index": 4,
+              "text": "승화"
+            },
+            {
+              "index": 5,
+              "text": "융해"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "승화",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-20",
+          "key": "own-questions-2-020",
+          "number": 20,
+          "page_number": null,
+          "chapter": "제제학 · 보기조합형",
+          "question_kind": "multiple_choice",
+          "stem": "서방성 코팅 펠릿에 대해 옳은 것은? ㄱ. 막 두께는 방출에 영향. ㄴ. 막 투과성은 방출에 영향. ㄷ. 코팅 파괴 후에도 방출은 항상 동일.",
+          "answer_text": "ㄱ, ㄴ",
+          "explanation_text": "두께와 투과성은 약물 확산·방출을 좌우할 수 있다. 코팅 파괴는 방출 조절을 없앨 수 있어 ㄷ은 틀리다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "ㄴ, ㄷ"
+            },
+            {
+              "index": 2,
+              "text": "ㄱ, ㄴ, ㄷ"
+            },
+            {
+              "index": 3,
+              "text": "ㄱ만"
+            },
+            {
+              "index": 4,
+              "text": "ㄴ만"
+            },
+            {
+              "index": 5,
+              "text": "ㄱ, ㄴ"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "ㄱ, ㄴ",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-21",
+          "key": "own-questions-2-021",
+          "number": 21,
+          "page_number": null,
+          "chapter": "유기화학 · 기전형",
+          "question_kind": "multiple_choice",
+          "stem": "키랄 탄소에서 단일 SN2 반응의 전형적인 입체화학 결과는?",
+          "answer_text": "입체배치 반전",
+          "explanation_text": "친핵체의 후면 공격으로 Walden 반전이 일어난다. CIP 우선순위가 변하면 R/S 문자만으로 반전 여부를 판단하지 않는다.\n\n참고: https://openstax.org/books/organic-chemistry/pages/11-summary",
+          "choices": [
+            {
+              "index": 1,
+              "text": "입체배치 반전"
+            },
+            {
+              "index": 2,
+              "text": "완전 보존"
+            },
+            {
+              "index": 3,
+              "text": "항상 라세미화"
+            },
+            {
+              "index": 4,
+              "text": "입체중심 두 개 생성"
+            },
+            {
+              "index": 5,
+              "text": "모든 결합 평면화"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "입체배치 반전",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://openstax.org/books/organic-chemistry/pages/11-summary"
+          ]
+        },
+        {
+          "id": "own2-22",
+          "key": "own-questions-2-022",
+          "number": 22,
+          "page_number": null,
+          "chapter": "유기화학 · 반응조건형",
+          "question_kind": "multiple_choice",
+          "stem": "E2에서 β-H와 이탈기의 유리한 배열은?",
+          "answer_text": "anti-periplanar",
+          "explanation_text": "E2는 대체로 anti-periplanar 배열을 선호한다. 시클로헥산 의자형에서는 trans-diaxial 조건이 중요하다.\n\n참고: https://openstax.org/books/organic-chemistry/pages/11-summary",
+          "choices": [
+            {
+              "index": 1,
+              "text": "임의 방향"
+            },
+            {
+              "index": 2,
+              "text": "anti-periplanar"
+            },
+            {
+              "index": 3,
+              "text": "항상 cis 평면"
+            },
+            {
+              "index": 4,
+              "text": "동일 탄소에 결합"
+            },
+            {
+              "index": 5,
+              "text": "서로 90°"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "anti-periplanar",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://openstax.org/books/organic-chemistry/pages/11-summary"
+          ]
+        },
+        {
+          "id": "own2-23",
+          "key": "own-questions-2-023",
+          "number": 23,
+          "page_number": null,
+          "chapter": "유기화학 · 속도식형",
+          "question_kind": "multiple_choice",
+          "stem": "단순 SN1의 속도결정단계가 기질의 이온화라면 속도식은?",
+          "answer_text": "k[기질]",
+          "explanation_text": "SN1의 느린 단계는 이탈기가 떨어지는 단분자 단계로 이상적인 경우 속도는 기질 농도에 비례한다.\n\n참고: https://openstax.org/books/organic-chemistry/pages/11-summary",
+          "choices": [
+            {
+              "index": 1,
+              "text": "k/[기질]"
+            },
+            {
+              "index": 2,
+              "text": "k[기질][친핵체]"
+            },
+            {
+              "index": 3,
+              "text": "k[기질]"
+            },
+            {
+              "index": 4,
+              "text": "k[친핵체]²"
+            },
+            {
+              "index": 5,
+              "text": "k[기질]²"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "k[기질]",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://openstax.org/books/organic-chemistry/pages/11-summary"
+          ]
+        },
+        {
+          "id": "own2-24",
+          "key": "own-questions-2-024",
+          "number": 24,
+          "page_number": null,
+          "chapter": "유기화학 · 시약선택형",
+          "question_kind": "multiple_choice",
+          "stem": "케톤을 2차 알코올로 환원하는 시약은?",
+          "answer_text": "NaBH₄",
+          "explanation_text": "NaBH₄는 케톤을 2차 알코올로 환원한다. PCC·KMnO₄는 대표적 산화제다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "SOCl₂"
+            },
+            {
+              "index": 2,
+              "text": "PCC"
+            },
+            {
+              "index": 3,
+              "text": "KMnO₄"
+            },
+            {
+              "index": 4,
+              "text": "NaBH₄"
+            },
+            {
+              "index": 5,
+              "text": "Br₂/FeBr₃"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "NaBH₄",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-25",
+          "key": "own-questions-2-025",
+          "number": 25,
+          "page_number": null,
+          "chapter": "유기화학 · 생성물형",
+          "question_kind": "multiple_choice",
+          "stem": "2-Propanol의 산화로 주로 생성되는 카보닐 화합물은?",
+          "answer_text": "Propanone",
+          "explanation_text": "2차 알코올의 산화는 일반적으로 케톤을 준다. 2-Propanol은 acetone(propanone)으로 산화된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Propanal"
+            },
+            {
+              "index": 2,
+              "text": "Propanoic acid"
+            },
+            {
+              "index": 3,
+              "text": "Ethanal"
+            },
+            {
+              "index": 4,
+              "text": "Methanal"
+            },
+            {
+              "index": 5,
+              "text": "Propanone"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "Propanone",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-26",
+          "key": "own-questions-2-026",
+          "number": 26,
+          "page_number": null,
+          "chapter": "유기화학 · 구조비교형",
+          "question_kind": "multiple_choice",
+          "stem": "서로 거울상이며 겹쳐지지 않는 입체이성질체의 관계는?",
+          "answer_text": "Enantiomer",
+          "explanation_text": "거울상이고 겹쳐지지 않으면 enantiomer다. 거울상 관계가 아닌 입체이성질체는 diastereomer다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Enantiomer"
+            },
+            {
+              "index": 2,
+              "text": "Conformer"
+            },
+            {
+              "index": 3,
+              "text": "동일 화합물"
+            },
+            {
+              "index": 4,
+              "text": "Constitutional isomer"
+            },
+            {
+              "index": 5,
+              "text": "항상 meso"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "Enantiomer",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-27",
+          "key": "own-questions-2-027",
+          "number": 27,
+          "page_number": null,
+          "chapter": "유기화학 · 반응예측형",
+          "question_kind": "multiple_choice",
+          "stem": "에텐에 Br₂를 비친핵성 용매에서 첨가한다. 대표 중간체와 기전은?",
+          "answer_text": "Bromonium ion을 거치는 친전자성 첨가",
+          "explanation_text": "π결합과 Br₂가 가교 bromonium을 형성한 뒤 Br⁻가 공격한다. 일반적으로 anti 첨가로 설명한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "카보양이온의 필수 재배열"
+            },
+            {
+              "index": 2,
+              "text": "Bromonium ion을 거치는 친전자성 첨가"
+            },
+            {
+              "index": 3,
+              "text": "SN1 가수분해"
+            },
+            {
+              "index": 4,
+              "text": "Diels–Alder"
+            },
+            {
+              "index": 5,
+              "text": "에스터화"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "Bromonium ion을 거치는 친전자성 첨가",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-28",
+          "key": "own-questions-2-028",
+          "number": 28,
+          "page_number": null,
+          "chapter": "의약화학 · 약물관계형",
+          "question_kind": "multiple_choice",
+          "stem": "Omeprazole과 esomeprazole의 관계는?",
+          "answer_text": "라세미체와 그 S-거울상이성질체",
+          "explanation_text": "Omeprazole은 라세미체, esomeprazole은 S-이성질체다. Enalapril–enalaprilat은 전구약물–활성대사체 관계다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "구조이성질체"
+            },
+            {
+              "index": 2,
+              "text": "염과 유리염기"
+            },
+            {
+              "index": 3,
+              "text": "라세미체와 그 S-거울상이성질체"
+            },
+            {
+              "index": 4,
+              "text": "단백질과 PEG 결합체"
+            },
+            {
+              "index": 5,
+              "text": "전구약물과 활성대사체"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "라세미체와 그 S-거울상이성질체",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-29",
+          "key": "own-questions-2-029",
+          "number": 29,
+          "page_number": null,
+          "chapter": "의약화학 · 결합판단형",
+          "question_kind": "multiple_choice",
+          "stem": "약물 4차 암모늄 양이온과 수용체 Asp 카복실레이트 사이 대표 상호작용은?",
+          "answer_text": "이온성 상호작용",
+          "explanation_text": "반대 전하 간 정전기적 인력이 단서다. 실제 친화도는 거리와 용매화 및 다른 상호작용에도 좌우된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "소수성 결합만"
+            },
+            {
+              "index": 2,
+              "text": "금속 배위"
+            },
+            {
+              "index": 3,
+              "text": "이황화결합"
+            },
+            {
+              "index": 4,
+              "text": "이온성 상호작용"
+            },
+            {
+              "index": 5,
+              "text": "π–π 적층"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "이온성 상호작용",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-30",
+          "key": "own-questions-2-030",
+          "number": 30,
+          "page_number": null,
+          "chapter": "유기화학 · 보기조합형",
+          "question_kind": "multiple_choice",
+          "stem": "공명에 대해 옳은 것은? ㄱ. 원자핵 배열이 같다. ㄴ. 전자 배치가 다르다. ㄷ. 실제 분자는 공명 구조들을 빠르게 왕복한다.",
+          "answer_text": "ㄱ, ㄴ",
+          "explanation_text": "공명은 동일 핵 배열의 여러 전자 배치로 전자 비편재화를 표현한다. 실제 분자는 공명 혼성체이며 왕복하는 혼합물이 아니다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "ㄱ만"
+            },
+            {
+              "index": 2,
+              "text": "ㄴ만"
+            },
+            {
+              "index": 3,
+              "text": "ㄷ만"
+            },
+            {
+              "index": 4,
+              "text": "ㄴ, ㄷ"
+            },
+            {
+              "index": 5,
+              "text": "ㄱ, ㄴ"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "ㄱ, ㄴ",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-31",
+          "key": "own-questions-2-031",
+          "number": 31,
+          "page_number": null,
+          "chapter": "품질시험 · 자료해석형",
+          "question_kind": "multiple_choice",
+          "stem": "반복 측정값이 서로 가깝지만 참값에서 지속적으로 벗어난다. 적절한 해석은?",
+          "answer_text": "정밀성은 좋지만 정확성은 낮을 수 있다",
+          "explanation_text": "정밀성은 측정값 간 산포, 정확성은 참값·인정 기준값과의 일치 정도다. 반복값이 가깝다는 사실만으로 정확성이 보장되지 않는다.\n\n참고: https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf",
+          "choices": [
+            {
+              "index": 1,
+              "text": "정밀성은 좋지만 정확성은 낮을 수 있다"
+            },
+            {
+              "index": 2,
+              "text": "정확성과 정밀성 보장"
+            },
+            {
+              "index": 3,
+              "text": "정밀성만 항상 나쁨"
+            },
+            {
+              "index": 4,
+              "text": "직선성 자동 입증"
+            },
+            {
+              "index": 5,
+              "text": "특이성 자동 입증"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "정밀성은 좋지만 정확성은 낮을 수 있다",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf"
+          ]
+        },
+        {
+          "id": "own2-32",
+          "key": "own-questions-2-032",
+          "number": 32,
+          "page_number": null,
+          "chapter": "품질시험 · 사례형",
+          "question_kind": "multiple_choice",
+          "stem": "주성분 피크에 분해산물이 겹쳐 정량값이 높아졌다. 직접 문제되는 성능은?",
+          "answer_text": "특이성/선택성",
+          "explanation_text": "다른 성분 존재하에서 분석 대상을 구별·정량하는 특이성/선택성이 부족하다. 높은 회수율 하나만으로 간섭 부재가 보장되지 않는다.\n\n참고: https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf",
+          "choices": [
+            {
+              "index": 1,
+              "text": "범위"
+            },
+            {
+              "index": 2,
+              "text": "특이성/선택성"
+            },
+            {
+              "index": 3,
+              "text": "시료 무게"
+            },
+            {
+              "index": 4,
+              "text": "실내 습도"
+            },
+            {
+              "index": 5,
+              "text": "색상"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "특이성/선택성",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf"
+          ]
+        },
+        {
+          "id": "own2-33",
+          "key": "own-questions-2-033",
+          "number": 33,
+          "page_number": null,
+          "chapter": "품질시험 · 사례형",
+          "question_kind": "multiple_choice",
+          "stem": "이동상 pH와 유속을 소폭 바꿔도 분석 결과가 신뢰할 만한지 평가했다. 평가 개념은?",
+          "answer_text": "완건성(robustness)",
+          "explanation_text": "완건성은 작고 의도적인 분석 조건 변화에서도 요구 성능이 유지되는지를 다룬다.\n\n참고: https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf",
+          "choices": [
+            {
+              "index": 1,
+              "text": "무균성"
+            },
+            {
+              "index": 2,
+              "text": "포장 완전성"
+            },
+            {
+              "index": 3,
+              "text": "완건성(robustness)"
+            },
+            {
+              "index": 4,
+              "text": "순응도"
+            },
+            {
+              "index": 5,
+              "text": "독성"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "완건성(robustness)",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf"
+          ]
+        },
+        {
+          "id": "own2-34",
+          "key": "own-questions-2-034",
+          "number": 34,
+          "page_number": null,
+          "chapter": "품질제조 · 사례형",
+          "question_kind": "multiple_choice",
+          "stem": "출하시험에서 OOS 결과가 나왔다. 가장 적절한 초기 대응은?",
+          "answer_text": "절차에 따라 조사하고 자료·시료 보존",
+          "explanation_text": "정해진 절차로 실험실 오류와 제조 원인 등을 조사한다. 근거 없는 재시험·불리한 결과 삭제로 적합성을 만들면 안 된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "기록 없이 출하"
+            },
+            {
+              "index": 2,
+              "text": "적합할 때까지 반복시험"
+            },
+            {
+              "index": 3,
+              "text": "처음 결과 삭제"
+            },
+            {
+              "index": 4,
+              "text": "절차에 따라 조사하고 자료·시료 보존"
+            },
+            {
+              "index": 5,
+              "text": "평균만 적합하면 출하"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "절차에 따라 조사하고 자료·시료 보존",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-35",
+          "key": "own-questions-2-035",
+          "number": 35,
+          "page_number": null,
+          "chapter": "품질제조 · 사례형",
+          "question_kind": "multiple_choice",
+          "stem": "원료 공급자를 변경할 때 적절한 품질시스템 절차는?",
+          "answer_text": "변경관리와 위험·영향평가 및 필요한 적격성 확인",
+          "explanation_text": "원료 변경은 불순물·물성·공정성에 영향을 줄 수 있다. 변경관리로 평가하고 필요한 공급자 적격성 확인·시험·밸리데이션을 수행한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "구두 통보만"
+            },
+            {
+              "index": 2,
+              "text": "공급자명만 변경"
+            },
+            {
+              "index": 3,
+              "text": "외관만 비교"
+            },
+            {
+              "index": 4,
+              "text": "출하 후에만 영향평가"
+            },
+            {
+              "index": 5,
+              "text": "변경관리와 위험·영향평가 및 필요한 적격성 확인"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "변경관리와 위험·영향평가 및 필요한 적격성 확인",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-36",
+          "key": "own-questions-2-036",
+          "number": 36,
+          "page_number": null,
+          "chapter": "품질제조 · 보기조합형",
+          "question_kind": "multiple_choice",
+          "stem": "CAPA에 대해 옳은 것은? ㄱ. 원인 조사로 시정조치 설정. ㄴ. 조치 후 효과 확인 필요. ㄷ. 문서만 작성하면 재발 위험은 반드시 소멸.",
+          "answer_text": "ㄱ, ㄴ",
+          "explanation_text": "CAPA는 원인을 시정하고 재발·발생 위험을 낮추는 체계다. 효과 확인이 필요하며 문서 작성만으로 충분하지 않다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "ㄱ, ㄴ"
+            },
+            {
+              "index": 2,
+              "text": "ㄱ만"
+            },
+            {
+              "index": 3,
+              "text": "ㄴ만"
+            },
+            {
+              "index": 4,
+              "text": "ㄷ만"
+            },
+            {
+              "index": 5,
+              "text": "ㄱ, ㄴ, ㄷ"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "ㄱ, ㄴ",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-37",
+          "key": "own-questions-2-037",
+          "number": 37,
+          "page_number": null,
+          "chapter": "품질제조 · 구분형",
+          "question_kind": "multiple_choice",
+          "stem": "설비가 의도된 운전 범위에서 정상 작동하는지 평가하는 단계는?",
+          "answer_text": "OQ",
+          "explanation_text": "OQ는 운전적격성평가, IQ는 설치적격성평가, PQ는 성능적격성평가다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "DQ"
+            },
+            {
+              "index": 2,
+              "text": "OQ"
+            },
+            {
+              "index": 3,
+              "text": "IQ"
+            },
+            {
+              "index": 4,
+              "text": "시판 후 조사"
+            },
+            {
+              "index": 5,
+              "text": "안전성약리시험"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "OQ",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-38",
+          "key": "own-questions-2-038",
+          "number": 38,
+          "page_number": null,
+          "chapter": "품질·멸균 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "D값 2분인 일정 멸균 조건에서 초기 10⁶을 기대 생존수 10⁻⁶으로 낮추는 이론적 시간은? 일차 사멸을 가정한다.",
+          "answer_text": "24분",
+          "explanation_text": "12 log 감소이므로 12×2=24분. 10⁻⁶은 기대값이며 실제 균을 소수 단위로 센다는 뜻이 아니다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "12분"
+            },
+            {
+              "index": 2,
+              "text": "18분"
+            },
+            {
+              "index": 3,
+              "text": "24분"
+            },
+            {
+              "index": 4,
+              "text": "36분"
+            },
+            {
+              "index": 5,
+              "text": "4분"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "24분",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-39",
+          "key": "own-questions-2-039",
+          "number": 39,
+          "page_number": null,
+          "chapter": "품질·멸균 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "온도를 10°C 높이자 D값이 10분에서 1분으로 줄었다. z값은?",
+          "answer_text": "10°C",
+          "explanation_text": "z값은 D값을 10배 변화시키는 데 필요한 온도 변화다. 여기서는 10°C다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "100°C"
+            },
+            {
+              "index": 2,
+              "text": "1°C"
+            },
+            {
+              "index": 3,
+              "text": "5°C"
+            },
+            {
+              "index": 4,
+              "text": "10°C"
+            },
+            {
+              "index": 5,
+              "text": "20°C"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "10°C",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-40",
+          "key": "own-questions-2-040",
+          "number": 40,
+          "page_number": null,
+          "chapter": "품질·미생물시험 · 구분형",
+          "question_kind": "multiple_choice",
+          "stem": "주사제 엔도톡신 시험과 무균시험에 대한 설명은?",
+          "answer_text": "목적이 달라 각각의 관리가 필요",
+          "explanation_text": "무균시험은 생육 가능한 미생물, 세균성 엔도톡신 시험은 그람음성균 유래 성분을 다룬다. 균 사멸 후에도 엔도톡신이 남을 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "무균 적합이면 엔도톡신도 반드시 없음"
+            },
+            {
+              "index": 2,
+              "text": "엔도톡신 시험은 살아 있는 균만 셈"
+            },
+            {
+              "index": 3,
+              "text": "두 시험 동일"
+            },
+            {
+              "index": 4,
+              "text": "엔도톡신은 증류수에만 존재"
+            },
+            {
+              "index": 5,
+              "text": "목적이 달라 각각의 관리가 필요"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "목적이 달라 각각의 관리가 필요",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-41",
+          "key": "own-questions-2-041",
+          "number": 41,
+          "page_number": null,
+          "chapter": "생화학 · 구분형",
+          "question_kind": "multiple_choice",
+          "stem": "정세관 내 환경 유지와 androgen-binding protein 생성 등으로 정자 형성을 돕는 세포는?",
+          "answer_text": "세르톨리 세포",
+          "explanation_text": "세르톨리 세포는 정자 형성을 지지하며 ABP·inhibin 등을 생성한다. 테스토스테론 합성·분비를 물으면 레이디히다. 회상 문항의 동사를 확인해야 한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "세르톨리 세포"
+            },
+            {
+              "index": 2,
+              "text": "레이디히 세포"
+            },
+            {
+              "index": 3,
+              "text": "췌장 α세포"
+            },
+            {
+              "index": 4,
+              "text": "부신 수질 세포"
+            },
+            {
+              "index": 5,
+              "text": "갑상샘 C세포"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "세르톨리 세포",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-42",
+          "key": "own-questions-2-042",
+          "number": 42,
+          "page_number": null,
+          "chapter": "생화학 · 구조판단형",
+          "question_kind": "multiple_choice",
+          "stem": "Ceramide에 인산콜린이 결합한 지질은?",
+          "answer_text": "Sphingomyelin",
+          "explanation_text": "Sphingomyelin은 인산콜린을 포함한 스핑고인지질이다. 당 하나면 cerebroside, 시알산 포함 올리고당이면 ganglioside를 구분한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Galactocerebroside"
+            },
+            {
+              "index": 2,
+              "text": "Sphingomyelin"
+            },
+            {
+              "index": 3,
+              "text": "Ganglioside GM1"
+            },
+            {
+              "index": 4,
+              "text": "Triacylglycerol"
+            },
+            {
+              "index": 5,
+              "text": "Cholesterol"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "Sphingomyelin",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-43",
+          "key": "own-questions-2-043",
+          "number": 43,
+          "page_number": null,
+          "chapter": "생화학 · 경로형",
+          "question_kind": "multiple_choice",
+          "stem": "요소회로의 세포 내 위치는?",
+          "answer_text": "미토콘드리아와 세포질",
+          "explanation_text": "앞 단계 CPS I·OTC는 미토콘드리아, 나머지 주요 단계는 세포질이다. 전부 세포질에서 일어난다는 설명은 틀리다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "전부 세포질"
+            },
+            {
+              "index": 2,
+              "text": "전부 소포체"
+            },
+            {
+              "index": 3,
+              "text": "미토콘드리아와 세포질"
+            },
+            {
+              "index": 4,
+              "text": "전부 리소좀"
+            },
+            {
+              "index": 5,
+              "text": "전부 핵"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "미토콘드리아와 세포질",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-44",
+          "key": "own-questions-2-044",
+          "number": 44,
+          "page_number": null,
+          "chapter": "미생물학 · 기전비교형",
+          "question_kind": "multiple_choice",
+          "stem": "23S rRNA 메틸화에 따른 MLSB 내성의 계열 조합은?",
+          "answer_text": "마크로라이드·린코사마이드·스트렙토그라민 B",
+          "explanation_text": "MLSB는 macrolide, lincosamide, streptogramin B다. Erm에 의한 표적 변형으로 교차내성이 생길 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "퀴놀론·리파마이신"
+            },
+            {
+              "index": 2,
+              "text": "페니실린·세팔로스포린"
+            },
+            {
+              "index": 3,
+              "text": "아미노글리코사이드·폴리믹신"
+            },
+            {
+              "index": 4,
+              "text": "마크로라이드·린코사마이드·스트렙토그라민 B"
+            },
+            {
+              "index": 5,
+              "text": "설폰아미드·트리메토프림"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "마크로라이드·린코사마이드·스트렙토그라민 B",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-45",
+          "key": "own-questions-2-045",
+          "number": 45,
+          "page_number": null,
+          "chapter": "분석학 · 구분형",
+          "question_kind": "multiple_choice",
+          "stem": "전통적 정성분석에서 묽은 HCl로 침전시키는 제1족 양이온은?",
+          "answer_text": "Pb²⁺",
+          "explanation_text": "전통적 정성분석 제1족에는 Ag⁺, Pb²⁺, Hg₂²⁺ 등이 포함된다. 주기율표 1족 알칼리금속과 다른 분류다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "Na⁺"
+            },
+            {
+              "index": 2,
+              "text": "K⁺"
+            },
+            {
+              "index": 3,
+              "text": "Mg²⁺"
+            },
+            {
+              "index": 4,
+              "text": "Ca²⁺"
+            },
+            {
+              "index": 5,
+              "text": "Pb²⁺"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "Pb²⁺",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-46",
+          "key": "own-questions-2-046",
+          "number": 46,
+          "page_number": null,
+          "chapter": "역학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "환자 100명 중 노출자 60명, 대조군 100명 중 노출자 30명이다. 오즈비는?",
+          "answer_text": "3.5",
+          "explanation_text": "OR=(60×70)/(40×30)=3.5. 환자-대조군 표본에서 발생위험을 직접 계산했다고 해석하면 안 된다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "3.5"
+            },
+            {
+              "index": 2,
+              "text": "2.0"
+            },
+            {
+              "index": 3,
+              "text": "0.29"
+            },
+            {
+              "index": 4,
+              "text": "1.5"
+            },
+            {
+              "index": 5,
+              "text": "7.0"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "3.5",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-47",
+          "key": "own-questions-2-047",
+          "number": 47,
+          "page_number": null,
+          "chapter": "역학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "환자 100명 중 검사 양성 90명, 비환자 200명 중 검사 음성 160명이다. 민감도는?",
+          "answer_text": "90%",
+          "explanation_text": "민감도=TP/(TP+FN)=90/100=90%. 특이도는 160/200=80%다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "80%"
+            },
+            {
+              "index": 2,
+              "text": "90%"
+            },
+            {
+              "index": 3,
+              "text": "40%"
+            },
+            {
+              "index": 4,
+              "text": "64%"
+            },
+            {
+              "index": 5,
+              "text": "95%"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "90%",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-48",
+          "key": "own-questions-2-048",
+          "number": 48,
+          "page_number": null,
+          "chapter": "역학 · 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "치료군 사건률 10%, 대조군 15%다. 동일 관찰기간에서 ARR과 NNT는?",
+          "answer_text": "ARR 5%p, NNT 20",
+          "explanation_text": "ARR=0.15−0.10=0.05, NNT=1/0.05=20이다. 상대위험감소 약 33%와 절대감소 5%p를 구분한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "ARR 5%, NNT 5"
+            },
+            {
+              "index": 2,
+              "text": "ARR 10%, NNT 10"
+            },
+            {
+              "index": 3,
+              "text": "ARR 5%p, NNT 20"
+            },
+            {
+              "index": 4,
+              "text": "ARR 33%p, NNT 3"
+            },
+            {
+              "index": 5,
+              "text": "ARR 50%, NNT 2"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "ARR 5%p, NNT 20",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-49",
+          "key": "own-questions-2-049",
+          "number": 49,
+          "page_number": null,
+          "chapter": "약무행정 · 제도구분형",
+          "question_kind": "multiple_choice",
+          "stem": "건강보험과 장기요양보험의 보험료 징수에 대한 올바른 설명은?",
+          "answer_text": "구분 고지하되 통합 징수",
+          "explanation_text": "국민건강보험공단 안내와 노인장기요양보험법 제8조에 따라 두 보험료를 구분해 고지하고 통합 징수한다. 65세 이상만 내는 보험료가 아니다.\n\n참고: https://www.nhis.or.kr/static/html/wbda/c/wbdac05.html",
+          "choices": [
+            {
+              "index": 1,
+              "text": "건강보험 가입자와 전혀 무관"
+            },
+            {
+              "index": 2,
+              "text": "65세 이상만 장기요양보험료 납부"
+            },
+            {
+              "index": 3,
+              "text": "두 보험료를 구분하지 않고 고지"
+            },
+            {
+              "index": 4,
+              "text": "구분 고지하되 통합 징수"
+            },
+            {
+              "index": 5,
+              "text": "민간 보험사가 징수"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "구분 고지하되 통합 징수",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://www.nhis.or.kr/static/html/wbda/c/wbdac05.html"
+          ]
+        },
+        {
+          "id": "own2-50",
+          "key": "own-questions-2-050",
+          "number": 50,
+          "page_number": null,
+          "chapter": "약무행정 · 사례형",
+          "question_kind": "multiple_choice",
+          "stem": "질병군별 입원에 대해 미리 정한 금액을 지급한다. 가장 가까운 방식은?",
+          "answer_text": "질병군 포괄수가제(DRG)",
+          "explanation_text": "DRG는 질병군별 입원 진료에 정한 금액을 지급한다. 일정 기간 등록 인원 기준인 인두제와 구분한다.\n\n참고: https://www.hira.or.kr/dummy.do?pgmid=HIRAA020028000000",
+          "choices": [
+            {
+              "index": 1,
+              "text": "행위별수가제"
+            },
+            {
+              "index": 2,
+              "text": "인두제"
+            },
+            {
+              "index": 3,
+              "text": "봉급제"
+            },
+            {
+              "index": 4,
+              "text": "성과급만"
+            },
+            {
+              "index": 5,
+              "text": "질병군 포괄수가제(DRG)"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "질병군 포괄수가제(DRG)",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://www.hira.or.kr/dummy.do?pgmid=HIRAA020028000000"
+          ]
+        },
+        {
+          "id": "own2-51",
+          "key": "own-questions-2-051",
+          "number": 51,
+          "page_number": null,
+          "chapter": "약무행정 · 유인분석형",
+          "question_kind": "multiple_choice",
+          "stem": "등록 환자당 일정 기간 정액을 지급하는 인두제에서 점검해야 할 위험은?",
+          "answer_text": "필요 서비스의 과소 제공",
+          "explanation_text": "인두제는 비용 절감 유인 때문에 필요한 서비스 과소 제공이나 고위험 환자 회피 위험을 점검해야 한다.\n\n참고: https://www.hira.or.kr/dummy.do?pgmid=HIRAA020028000000",
+          "choices": [
+            {
+              "index": 1,
+              "text": "필요 서비스의 과소 제공"
+            },
+            {
+              "index": 2,
+              "text": "모든 행위 무제한 별도 청구"
+            },
+            {
+              "index": 3,
+              "text": "진료량 비례 수입 증가만"
+            },
+            {
+              "index": 4,
+              "text": "모든 환자 동일 질병 강제"
+            },
+            {
+              "index": 5,
+              "text": "가입자 수와 수입 무관"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "필요 서비스의 과소 제공",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://www.hira.or.kr/dummy.do?pgmid=HIRAA020028000000"
+          ]
+        },
+        {
+          "id": "own2-52",
+          "key": "own-questions-2-052",
+          "number": 52,
+          "page_number": null,
+          "chapter": "약무행정 · 사례형",
+          "question_kind": "multiple_choice",
+          "stem": "처방·조제 시 타 기관 약물과의 중복·병용금기 등을 실시간 알려주는 서비스는?",
+          "answer_text": "DUR",
+          "explanation_text": "DUR은 처방·조제 단계의 안전정보 제공 서비스다. 지급제도 DRG, 제조품질 GMP, 비임상 GLP, 임상시험 GCP와 구분한다.\n\n참고: https://www.hira.or.kr/bbs/500/2024/05/BZ202405300045027.pdf",
+          "choices": [
+            {
+              "index": 1,
+              "text": "DRG"
+            },
+            {
+              "index": 2,
+              "text": "DUR"
+            },
+            {
+              "index": 3,
+              "text": "GMP"
+            },
+            {
+              "index": 4,
+              "text": "GLP"
+            },
+            {
+              "index": 5,
+              "text": "GCP"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "DUR",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://www.hira.or.kr/bbs/500/2024/05/BZ202405300045027.pdf"
+          ]
+        },
+        {
+          "id": "own2-53",
+          "key": "own-questions-2-053",
+          "number": 53,
+          "page_number": null,
+          "chapter": "약무행정 · 급여원칙형",
+          "question_kind": "multiple_choice",
+          "stem": "건강보험 본인부담상한제의 설명으로 적절한 것은?",
+          "answer_text": "대상 본인일부부담금 연간 합계가 개인별 상한을 넘으면 초과분을 부담",
+          "explanation_text": "본인부담상한제는 대상 본인일부부담금의 연간 합계를 기준으로 한다. 비급여 등 제외 항목이 있고 개인 소득 수준 등에 따라 상한이 달라진다.\n\n참고: https://www.nhis.or.kr/static/alim/paper/oldpaper/202408/sub/section4_7.html",
+          "choices": [
+            {
+              "index": 1,
+              "text": "보험료 납부액 상한"
+            },
+            {
+              "index": 2,
+              "text": "전 국민 같은 상한"
+            },
+            {
+              "index": 3,
+              "text": "대상 본인일부부담금 연간 합계가 개인별 상한을 넘으면 초과분을 부담"
+            },
+            {
+              "index": 4,
+              "text": "의료기관별 월 진료비 상한"
+            },
+            {
+              "index": 5,
+              "text": "모든 비급여 전액 환급"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "대상 본인일부부담금 연간 합계가 개인별 상한을 넘으면 초과분을 부담",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://www.nhis.or.kr/static/alim/paper/oldpaper/202408/sub/section4_7.html"
+          ]
+        },
+        {
+          "id": "own2-54",
+          "key": "own-questions-2-054",
+          "number": 54,
+          "page_number": null,
+          "chapter": "약무행정 · 기관구분형",
+          "question_kind": "multiple_choice",
+          "stem": "건강보험 진료비 심사와 요양급여 적정성 평가의 주요 담당 기관은?",
+          "answer_text": "건강보험심사평가원",
+          "explanation_text": "건강보험심사평가원은 요양급여비용 심사와 적정성 평가를 맡는다. 공단의 보험자 업무, 식약처의 품목 허가·안전관리와 구분한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "한국은행"
+            },
+            {
+              "index": 2,
+              "text": "식품의약품안전처"
+            },
+            {
+              "index": 3,
+              "text": "국립중앙의료원"
+            },
+            {
+              "index": 4,
+              "text": "건강보험심사평가원"
+            },
+            {
+              "index": 5,
+              "text": "제조사"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "건강보험심사평가원",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-55",
+          "key": "own-questions-2-055",
+          "number": 55,
+          "page_number": null,
+          "chapter": "약무행정 · 경제성 계산형",
+          "question_kind": "multiple_choice",
+          "stem": "새 치료 비용 500만 원·효과 5 QALY, 비교 치료 비용 300만 원·효과 4 QALY다. ICER는?",
+          "answer_text": "200만 원/QALY",
+          "explanation_text": "ICER=(500−300)/(5−4)=200만 원/QALY. 평균 비용효과비와 증분 비용효과비를 구분한다. 이 수치만으로 급여 여부가 자동 결정되지는 않는다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "100만 원/QALY"
+            },
+            {
+              "index": 2,
+              "text": "125만 원/QALY"
+            },
+            {
+              "index": 3,
+              "text": "300만 원/QALY"
+            },
+            {
+              "index": 4,
+              "text": "500만 원/QALY"
+            },
+            {
+              "index": 5,
+              "text": "200만 원/QALY"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "200만 원/QALY",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-56",
+          "key": "own-questions-2-056",
+          "number": 56,
+          "page_number": null,
+          "chapter": "약무행정 · 경제성 판단형",
+          "question_kind": "multiple_choice",
+          "stem": "같은 분석 조건에서 새 치료의 비용은 적고 효과는 더 좋다. 이를 무엇이라 하는가?",
+          "answer_text": "우월한 대안(dominant)",
+          "explanation_text": "비용이 낮고 효과가 높으면 우월하다. ICER 부호만 보지 말고 비용·효과의 사분면과 우월관계를 먼저 해석한다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "우월한 대안(dominant)"
+            },
+            {
+              "index": 2,
+              "text": "열등한 대안(dominated)"
+            },
+            {
+              "index": 3,
+              "text": "효과 동일"
+            },
+            {
+              "index": 4,
+              "text": "비용 동일"
+            },
+            {
+              "index": 5,
+              "text": "반드시 ICER 양수"
+            }
+          ],
+          "correct_index": 1,
+          "correct_indices": null,
+          "correct_text": "우월한 대안(dominant)",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-57",
+          "key": "own-questions-2-057",
+          "number": 57,
+          "page_number": null,
+          "chapter": "약무행정 · 보기조합형",
+          "question_kind": "multiple_choice",
+          "stem": "옳은 것은? ㄱ. 품목 허가와 급여 결정은 별개 절차. ㄴ. 허가약이 모든 조건에서 자동 급여되는 것은 아님. ㄷ. 급여 기준은 투여 대상·조건을 정할 수 있음.",
+          "answer_text": "ㄱ, ㄴ, ㄷ",
+          "explanation_text": "품목 허가와 건강보험 급여는 별도 제도다. 허가 자체가 모든 사용 조건에서 자동 급여를 뜻하지 않는다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "ㄱ만"
+            },
+            {
+              "index": 2,
+              "text": "ㄱ, ㄴ, ㄷ"
+            },
+            {
+              "index": 3,
+              "text": "ㄴ만"
+            },
+            {
+              "index": 4,
+              "text": "ㄱ, ㄴ"
+            },
+            {
+              "index": 5,
+              "text": "ㄴ, ㄷ"
+            }
+          ],
+          "correct_index": 2,
+          "correct_indices": null,
+          "correct_text": "ㄱ, ㄴ, ㄷ",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-58",
+          "key": "own-questions-2-058",
+          "number": 58,
+          "page_number": null,
+          "chapter": "약무행정 · 질관리형",
+          "question_kind": "multiple_choice",
+          "stem": "총액예산제에서 지출 한도를 운용할 때 함께 관리할 것은?",
+          "answer_text": "진료 질·대기시간·필요 진료 접근성",
+          "explanation_text": "지출 통제와 함께 과소 제공·대기시간·접근성 및 질을 평가해야 한다. 예산 준수 자체가 질을 보장하지 않는다.\n\n참고: https://www.hira.or.kr/dummy.do?pgmid=HIRAA020028000000",
+          "choices": [
+            {
+              "index": 1,
+              "text": "예산 준수로 질 자동 보장"
+            },
+            {
+              "index": 2,
+              "text": "기록 보존 금지"
+            },
+            {
+              "index": 3,
+              "text": "진료 질·대기시간·필요 진료 접근성"
+            },
+            {
+              "index": 4,
+              "text": "필요도 일괄 무시"
+            },
+            {
+              "index": 5,
+              "text": "대기시간은 평가 불필요"
+            }
+          ],
+          "correct_index": 3,
+          "correct_indices": null,
+          "correct_text": "진료 질·대기시간·필요 진료 접근성",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null,
+          "reference_urls": [
+            "https://www.hira.or.kr/dummy.do?pgmid=HIRAA020028000000"
+          ]
+        },
+        {
+          "id": "own2-59",
+          "key": "own-questions-2-059",
+          "number": 59,
+          "page_number": null,
+          "chapter": "약무행정 · 정보비대칭형",
+          "question_kind": "multiple_choice",
+          "stem": "환자는 진료 필요성과 선택지를 판단하기 어려워 전문가 설명에 의존한다. 관련 개념은?",
+          "answer_text": "정보 비대칭",
+          "explanation_text": "의료인과 환자 사이 전문정보 차이는 의료시장의 정보 비대칭을 만든다. 충분한 설명과 의사결정 지원으로 완화할 수 있다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "위험 완전 제거"
+            },
+            {
+              "index": 2,
+              "text": "완전정보"
+            },
+            {
+              "index": 3,
+              "text": "외부경제만"
+            },
+            {
+              "index": 4,
+              "text": "정보 비대칭"
+            },
+            {
+              "index": 5,
+              "text": "완전경쟁 보장"
+            }
+          ],
+          "correct_index": 4,
+          "correct_indices": null,
+          "correct_text": "정보 비대칭",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        },
+        {
+          "id": "own2-60",
+          "key": "own-questions-2-060",
+          "number": 60,
+          "page_number": null,
+          "chapter": "약무행정 · 보험 개념형",
+          "question_kind": "multiple_choice",
+          "stem": "보험 가입 후 본인 지출이 줄면서 서비스 이용 행동이 달라질 수 있는 현상은?",
+          "answer_text": "도덕적 해이",
+          "explanation_text": "도덕적 해이는 보험 보장 때문에 이용·예방 행동이 달라지는 경제학적 개념이다. 개인의 도덕성을 비난하는 표현이 아니다.",
+          "choices": [
+            {
+              "index": 1,
+              "text": "위험 분산"
+            },
+            {
+              "index": 2,
+              "text": "역선택만"
+            },
+            {
+              "index": 3,
+              "text": "규모의 경제"
+            },
+            {
+              "index": 4,
+              "text": "완전정보"
+            },
+            {
+              "index": 5,
+              "text": "도덕적 해이"
+            }
+          ],
+          "correct_index": 5,
+          "correct_indices": null,
+          "correct_text": "도덕적 해이",
+          "manual_reviewed": false,
+          "preview_src": null,
+          "preview_box": null,
+          "answer_image_src": null,
+          "answer_image_box": null
+        }
+      ]
     }
   ]
 }
