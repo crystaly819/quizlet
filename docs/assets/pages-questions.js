@@ -63,10 +63,14 @@ if (questionListRoot) {
       stem.textContent = question.stem;
       const page = document.createElement("span");
       page.className = "deck-meta";
-      const typeLabel = question.question_kind === "true_false" ? "OX형" : "단답형";
+      const typeLabel = question.question_kind === "true_false"
+        ? "OX형"
+        : question.question_kind === "multiple_choice"
+          ? "객관식"
+          : question.question_kind === "flashcard" ? "플래시카드" : "단답형";
       page.textContent = question.chapter
-        ? `${question.chapter} · ${typeLabel} · p.${question.page_number}`
-        : `p.${question.page_number}`;
+        ? question.chapter + " · " + typeLabel + (question.page_number ? " · p." + question.page_number : "")
+        : question.page_number ? "p." + question.page_number : typeLabel;
       content.appendChild(stem);
       content.appendChild(page);
       const status = document.createElement("span");
@@ -95,7 +99,11 @@ if (questionListRoot) {
       if (!response.ok) throw new Error("문제 목록을 불러오지 못했습니다. 새로고침해 주세요.");
       return response.json();
     })
-    .then((data) => {
+    .then(async (data) => {
+      const ownResponse = await fetch(new URL("./data/own-questions.json?v=20261205-own1", window.location.href));
+      if (!ownResponse.ok) throw new Error("자체문제 데이터를 불러오지 못했습니다.");
+      const ownData = await ownResponse.json();
+      data.decks.push(...ownData.decks);
       if (!deckSlug && data.decks.length) deckSlug = data.decks[0].slug;
       currentDeck = data.decks.find((deck) => deck.slug === deckSlug);
       if (!currentDeck) {
